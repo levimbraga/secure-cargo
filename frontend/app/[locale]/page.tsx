@@ -21,13 +21,13 @@ import { routing } from "@/i18n/routing";
 import { VARIANTS } from "@/lib/demo";
 import { demoSummary } from "@/lib/demo-summaries";
 import { explorerQueries } from "@/lib/gallery";
-import dashboardPhoneEn from "@/public/media/dashboard-phone-en.jpg";
-import dashboardPhonePt from "@/public/media/dashboard-phone-pt-BR.jpg";
-import dashboardWideEn from "@/public/media/dashboard-wide-en.jpg";
-import dashboardWidePt from "@/public/media/dashboard-wide-pt-BR.jpg";
-import explorerEn from "@/public/media/explorer-en.jpg";
-import explorerPt from "@/public/media/explorer-pt-BR.jpg";
-import heroPhoto from "@/public/media/hero.jpg";
+import dashboardPhoneEn from "@/public/media/dashboard-phone-en.webp";
+import dashboardPhonePt from "@/public/media/dashboard-phone-pt-BR.webp";
+import dashboardWideEn from "@/public/media/dashboard-wide-en.webp";
+import dashboardWidePt from "@/public/media/dashboard-wide-pt-BR.webp";
+import explorerEn from "@/public/media/explorer-en.webp";
+import explorerPt from "@/public/media/explorer-pt-BR.webp";
+import heroPhoto from "@/public/media/hero.webp";
 
 /** How it works, in the order the driver lives it. */
 const STEPS = [

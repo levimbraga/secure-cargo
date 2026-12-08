@@ -184,7 +184,7 @@ without JavaScript, and the full subtitle is always in the DOM for screen reader
    loaded and fixed (`ExampleClip`: lazy poster, the video mounts near the viewport after the page has
    loaded), with the example's own sentences, so they follow the gallery.
 6. **The explorer.** Four items (any load, each lashing, the whole trip, as safe as possible) and a
-   screenshot per language (`public/media/explorer-*.jpg`: the top view with the whole-trip failures in red
+   screenshot per language (`public/media/explorer-*.webp`: the top view with the whole-trip failures in red
    above the 3D replay; made with `video/landing/explorer.cjs` in the workspace).
 7. **The rules.** Brazil, the US and the EU in one line each, and a link to the rule sources page.
 8. **For insurers and carriers.** Three items, the dashboard screenshot, "Enter as demo insurer".

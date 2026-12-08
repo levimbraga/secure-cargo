@@ -23,7 +23,7 @@ export function ResultPreview() {
         <li key={state.id}>
           <Link href={`/app/new?sample=${state.sample}`} className="group grid grid-cols-[96px_1fr] items-start gap-4 md:grid-cols-[160px_1fr] md:gap-6">
             <Image
-              src={`/demo/samples/${state.sample}.jpg`}
+              src={`/media/sample-${state.sample}.webp`}
               alt=""
               width={320}
               height={240}
