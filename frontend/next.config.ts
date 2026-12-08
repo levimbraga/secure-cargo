@@ -23,7 +23,9 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
-    formats: ["image/avif", "image/webp"],
+    // Serve files as they are: Vercel's free plan caps image transformations. The landing page's
+    // images in `public/media/` are already sized and compressed for their slots.
+    unoptimized: true,
   },
   partialPrefetching: true,
   turbopack: {
