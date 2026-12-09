@@ -25,11 +25,11 @@ export type PageKey = "privacy" | "terms" | "cookies" | "methodology" | "rules";
 
 /** The date shown as "Last updated" on each page (YYYY-MM-DD, Brasília). */
 export const PAGE_UPDATED: Record<PageKey, string> = {
-  privacy: "2026-11-22",
-  terms: "2026-11-22",
-  cookies: "2026-11-21",
-  methodology: "2026-11-21",
-  rules: "2026-11-21",
+  privacy: "2026-12-09",
+  terms: "2026-12-09",
+  cookies: "2026-12-09",
+  methodology: "2026-12-09",
+  rules: "2026-12-09",
 };
 
 export const LEGAL_PAGES: readonly PageKey[] = ["privacy", "terms", "cookies"];

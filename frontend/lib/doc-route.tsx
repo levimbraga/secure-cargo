@@ -31,7 +31,7 @@ export function docRoute(key: PageKey) {
     const content = await pageContent(locale, key);
     return (
       <>
-        <SiteNav variant="full" />
+        <SiteNav />
         <DocPage content={content} updated={PAGE_UPDATED[key]} legal={LEGAL_PAGES.includes(key)} />
       </>
     );

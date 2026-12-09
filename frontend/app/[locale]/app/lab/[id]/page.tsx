@@ -39,7 +39,7 @@ export default function LabPage({ params }: PageProps<"/[locale]/app/lab/[id]">)
 
   return (
     <>
-      <SiteNav variant="minimal" />
+      <SiteNav />
       <main className="wide flex-1 pt-10 pb-24 md:pt-14">
         <LiveLab id={id} />
 

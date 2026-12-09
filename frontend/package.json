@@ -12,14 +12,11 @@
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
-    "guides": "WRITE_GUIDES=1 vitest run lib/inspection/photo-guide-art.test.ts",
     "e2e": "playwright test",
     "postinstall": "node scripts/copy-mujoco.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
-    "@clerk/localizations": "^4.26.1",
-    "@clerk/nextjs": "^7.10.5",
     "@mujoco/mujoco": "4.0.1",
     "@react-three/fiber": "^9.8.2",
     "class-variance-authority": "^0.7.1",

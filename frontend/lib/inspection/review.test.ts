@@ -2,7 +2,6 @@ import { describe, expect, it } from "vitest";
 
 import type { LoadDraft } from "@/lib/explorer/draft";
 
-import { scaledSize } from "./image";
 import { addUnit, removeUnit, resizeUnit, setCargo, splitWeight, weightOf, weightsComplete } from "./review";
 import { batteryPasses, type ContranCheck } from "./types";
 
@@ -71,13 +70,6 @@ describe("review edits", () => {
   it("gives a round cargo its usual cross-section", () => {
     const coil = setCargo(draft([pallet("u1", 0)]), bed, "u1", "steel_coil");
     expect(coil?.units[0]?.size_m).toEqual([1.6, 1.2, 1.6]);
-  });
-});
-
-describe("photos", () => {
-  it("are scaled so the long edge is at most 1568 px", () => {
-    expect(scaledSize(4032, 3024)).toEqual({ width: 1568, height: 1176 });
-    expect(scaledSize(800, 600)).toEqual({ width: 800, height: 600 });
   });
 });
 

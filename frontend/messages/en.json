@@ -8,16 +8,14 @@
     "home": "SecureCargo home",
     "sections": "Sections",
     "howItWorks": "How it works",
-    "insurers": "For insurers",
     "scenarios": "Scenarios",
     "github": "GitHub",
-    "cta": "Try the demo",
+    "cta": "See the samples",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "examples": "Examples",
-    "contact": "Contact",
-    "signIn": "Sign in",
-    "ctaLoading": "Starting the demo…"
+    "samples": "Samples",
+    "methodology": "How we calculate"
   },
   "LanguageSwitcher": {
     "label": "Language",
@@ -28,10 +26,10 @@
     "hero": {
       "title": "Physics-tested cargo securement.",
       "subtitle": "Simulate the trip before the truck leaves: see what slides, what tips and what to fix.",
-      "primary": "Try the demo",
+      "primary": "See the sample inspections",
       "secondary": "How it works",
       "photoAlt": "Black-and-white photograph of cargo held down by straps on a truck.",
-      "note": "A sample photo goes through the whole inspection. No account needed."
+      "note": "SecureCargo is no longer developed. Everything here was computed in advance: no sign-in, no photo upload."
     },
     "steps": {
       "label": "How it works",
@@ -80,32 +78,6 @@
       "caption": "Pallets with one strap each, as loaded and fixed. {event}.",
       "link": "Watch the replay"
     },
-    "explorer": {
-      "label": "The explorer",
-      "title": "Build any load and test it.",
-      "body": "Start from an example or pick any truck, cargo and trip, no account needed. Every change runs again live in your browser, with the same physics model the server uses.",
-      "items": {
-        "units": {
-          "title": "Any load",
-          "body": "Add, duplicate or remove units of any cargo, set each one's weight and drag it on the bed. The axle loads follow."
-        },
-        "lashings": {
-          "title": "Each lashing",
-          "body": "Choose every lashing: strap, chain or rope, over the top or diagonal, and the lashing point it goes to."
-        },
-        "trip": {
-          "title": "The whole trip",
-          "body": "Test the load in all 7 situations and against the rules: where it fails, and why."
-        },
-        "safe": {
-          "title": "As safe as possible",
-          "body": "One button looks for the smallest change that holds in every situation and meets the rules, and proves it on the server. The page's link keeps the load, to share it."
-        }
-      },
-      "alt": "The explorer: a top view of three stacks of plastic pallets tied with rope, with the units and lashings that fail the whole-trip test in red, and the same load in the 3D replay of a sudden lane change.",
-      "caption": "Plastic pallets tied with rope: the top view marks in red what fails the whole-trip test.",
-      "cta": "Open the explorer"
-    },
     "rules": {
       "label": "The rules",
       "title": "Brazil, the United States or the European Union.",
@@ -125,28 +97,6 @@
         }
       },
       "link": "Rule sources"
-    },
-    "companies": {
-      "label": "For insurers and carriers",
-      "title": "Know where the risk is in your fleet.",
-      "body": "Managers see every inspection their drivers make, which loads failed and were never fixed, and proof of every fix. Each inspection opens on the same result the driver sees.",
-      "items": {
-        "dashboard": {
-          "title": "Dashboard",
-          "body": "The three states for the period, the most common failures, each driver's record and the weekly trend."
-        },
-        "alerts": {
-          "title": "Alerts",
-          "body": "Loads that failed or are out of compliance with no proven fix after the hours your company sets."
-        },
-        "certificate": {
-          "title": "Certificate with QR",
-          "body": "A PDF for each approved or fixed-and-proven load, with a QR code anyone can scan to check it is authentic."
-        }
-      },
-      "alt": "The manager overview: counts for the three states, fixed and proven, failed with no proven fix, a weekly trend chart and the most common failures.",
-      "caption": "The manager overview, with the demo organization's data.",
-      "cta": "Enter as demo insurer"
     },
     "scenarios": {
       "title": "Examples",
@@ -170,36 +120,6 @@
           "body": "Tall cabinets standing free, in a sharp curve."
         }
       }
-    }
-  },
-  "App": {
-    "label": "Simulation server",
-    "note": "The driver flow arrives in the next phases. For now, this page checks the connection to the simulation server.",
-    "states": {
-      "loading": {
-        "badge": "Checking…",
-        "sentence": "Checking the simulation server."
-      },
-      "online": {
-        "badge": "Online",
-        "sentence": "The simulation server is online."
-      },
-      "offline": {
-        "badge": "Unavailable",
-        "sentence": "The simulation server is not responding."
-      }
-    },
-    "rows": {
-      "status": "Status",
-      "version": "API version",
-      "mujocoVersion": "Physics engine (MuJoCo)",
-      "endpoint": "Endpoint"
-    },
-    "retry": "Try again",
-    "errors": {
-      "unreachable": "The server could not be reached. Check your connection and try again in a moment.",
-      "bad_status": "The server answered with an error. Try again in a moment.",
-      "bad_payload": "The server answered in a format this page does not understand."
     }
   },
   "Scenario": {
@@ -526,9 +446,9 @@
   "Lab": {
     "label": "Live lab",
     "metaTitle": "{title} · Live lab · SecureCargo",
-    "description": "Change the event, the speed, the road and the lashing of this load, and watch MuJoCo simulate it again in your browser.",
+    "description": "Watch this load simulated by MuJoCo in your browser, as loaded and fixed, with the forces on every unit.",
     "open": "Open the live lab",
-    "openHint": "Change the event, the speed and the lashing; the physics runs in your browser.",
+    "openHint": "The physics runs in your browser: watch the load move, frame by frame, and push a unit to see how it reacts.",
     "listLink": "Live lab",
     "listLinkName": "{title}: live lab",
     "back": "Back to the replay",
@@ -572,7 +492,7 @@
     },
     "live": {
       "badge": "Live, not certified",
-      "browser": "Simulated in {seconds} s in your browser by MuJoCo WebAssembly. Certificates only use the server's result.",
+      "browser": "Simulated in {seconds} s in your browser by MuJoCo WebAssembly.",
       "serverBadge": "Simulated on the server",
       "server": {
         "no_wasm": "This browser cannot run WebAssembly, so the server simulated this run.",
@@ -664,8 +584,6 @@
     "product": "Product",
     "howItWorks": "How it works",
     "examples": "Examples",
-    "explorer": "Explorer",
-    "insurers": "For insurers",
     "resources": "Resources",
     "methodology": "How we calculate",
     "rules": "Rule sources",
@@ -674,10 +592,9 @@
     "privacy": "Privacy",
     "terms": "Terms",
     "cookies": "Cookies",
-    "contact": "Contact",
-    "contactUs": "Contact us",
     "copyright": "© 2026 SecureCargo",
-    "disclaimer": "Decision-support tool, not an engineering certification"
+    "disclaimer": "Decision-support tool, not an engineering certification",
+    "samples": "Sample inspections"
   },
   "Explorer": {
     "label": "Explorer",
@@ -942,21 +859,17 @@
     "metaTitle": "Examples · SecureCargo",
     "description": "Fourteen loads, each simulated as loaded and fixed: a clip of the 3D replay of every run, with MuJoCo's raw render as proof.",
     "title": "Fourteen loads, each simulated as loaded and fixed.",
-    "intro": "Every example opens in the explorer, where any of its choices can be changed. The matrix at the end shows which example covers each option the product supports.",
+    "intro": "Every example opens in the live lab, where MuJoCo runs it again in your browser. The matrix at the end shows which example covers each option the product supported.",
     "asLoaded": "As loaded",
     "fixed": "Fixed",
     "replay": "Replay",
     "lab": "Live lab",
-    "explorer": "Explorer",
-    "explorerFixed": "Explorer, fixed",
     "replayName": "{title}: replay",
     "labName": "{title}: live lab",
-    "explorerName": "{title}: open as loaded in the explorer",
-    "explorerFixedName": "{title}: open fixed in the explorer",
     "clip": {
       "alt": "{title}, {variant}: clip of the 3D replay",
-      "open": "Open live in the explorer",
-      "openName": "{title}, {variant}: open live in the explorer",
+      "open": "Open in the live lab",
+      "openName": "{title}, {variant}: open in the live lab",
       "play": "Play the clip",
       "pause": "Pause the clip",
       "raw": "Raw MuJoCo view",
@@ -1003,296 +916,6 @@
         "EU": "European Union (Directive 2014/47/EU)"
       }
     }
-  },
-  "AppHome": {
-    "label": "App",
-    "title": "Check a load before the trip.",
-    "explorer": "Open the explorer",
-    "examples": "All examples and coverage",
-    "listLabel": "Examples"
-  },
-  "AppNav": {
-    "inspections": "Inspections",
-    "org": "Organization",
-    "admin": "Admin",
-    "examples": "Examples",
-    "explorer": "Explorer",
-    "lab": "Lab",
-    "signIn": "Sign in",
-    "menu": "App sections",
-    "demoBadge": "Demo",
-    "demoResets": "Demo data resets daily.",
-    "trucks": "My trucks",
-    "alertsBadge": "{count, plural, one {# alert} other {# alerts}}",
-    "demoExit": "Exit",
-    "overview": "Overview",
-    "alerts": "Alerts",
-    "members": "Members",
-    "homeLabel": "Your SecureCargo home",
-    "roleDriver": "Driver",
-    "roleManager": "Manager",
-    "roleAdmin": "Admin",
-    "platform": "Platform",
-    "context": "Signed in: {context}",
-    "switchToInsurer": "Switch to insurer view",
-    "switchToDriver": "Switch to driver view",
-    "switching": "Switching…",
-    "demoMenu": "Demo options",
-    "switchFailed": "Could not switch. Try again.",
-    "deleteAccount": "Delete my account"
-  },
-  "Auth": {
-    "label": "Account",
-    "title": "Inspect a load before the trip.",
-    "sentence": "Drivers create inspections from photos; managers at insurers and carriers see every inspection of their organization.",
-    "demoLabel": "Just looking?",
-    "demoDriver": "Enter as demo driver",
-    "demoInsurer": "Enter as demo insurer",
-    "demoNote": "Both open the demo organization Demo Fleet, with drivers and inspections already in it. Nothing to sign up for.",
-    "entering": "Signing in…",
-    "errors": {
-      "rate_limited": "Too many attempts. Wait a minute and try again.",
-      "demo_unavailable": "The demo accounts are not available right now.",
-      "failed": "Could not sign in. Try again."
-    },
-    "unavailable": "Sign-in is not available right now. The examples and the explorer work without an account.",
-    "signingIn": {
-      "driver": "Signing you in as the demo driver…",
-      "insurer": "Signing you in as the demo insurer…"
-    },
-    "signingInNote": "Opening the demo organization Demo Fleet. This takes a few seconds.",
-    "form": {
-      "tabs": "Sign in or create an account",
-      "signInTab": "Sign in",
-      "signUpTab": "Create account",
-      "email": "Email",
-      "password": "Password",
-      "newPassword": "New password",
-      "choosePassword": "Choose a password",
-      "show": "Show",
-      "hide": "Hide",
-      "code": "6-digit code",
-      "passwordHint": "At least {min} characters. Passwords found in data leaks are refused.",
-      "signIn": "Sign in",
-      "signingIn": "Signing in…",
-      "forgot": "Forgot password?",
-      "resetTitle": "Reset your password",
-      "resetSentence": "We email you a 6-digit code. Enter it with your new password.",
-      "sendCode": "Email me a code",
-      "sending": "Sending…",
-      "codeSent": "We sent a 6-digit code to {email}. It may take a minute; check spam too.",
-      "savePassword": "Save password and sign in",
-      "saving": "Saving…",
-      "backToSignIn": "Back to sign in",
-      "createAccount": "Create account",
-      "creating": "Creating…",
-      "signInInstead": "Sign in with this email instead",
-      "verifyTitle": "Confirm your email",
-      "verify": "Confirm and continue",
-      "verifying": "Confirming…",
-      "resend": "Send a new code",
-      "inviteTitle": "You were invited to an organization",
-      "inviteSentence": "Choose a password for your account. Your email comes from the invitation.",
-      "acceptInvite": "Create account and join",
-      "inviteSigningIn": "Accepting the invitation and signing you in…",
-      "inviteComplete": "This invitation was already accepted. Sign in with your email and password.",
-      "errors": {
-        "wrong_password": "Wrong email or password.",
-        "no_account": "No account with this email. Create one in the other tab.",
-        "account_exists": "An account with this email already exists.",
-        "weak_password": "This password is too easy to guess or appeared in a data leak. Choose another.",
-        "short_password": "The password needs at least {min} characters.",
-        "invalid_email": "Enter a valid email address.",
-        "wrong_code": "That code is not right. Check the email and try again.",
-        "code_expired": "The code expired. Ask for a new one.",
-        "too_many": "Too many attempts. Wait a few minutes and try again.",
-        "invite_used": "This invitation is no longer valid. Ask your manager for a new one.",
-        "failed": "Something went wrong. Try again."
-      },
-      "consent": "By creating an account you agree to the <terms>Terms</terms> and the <privacy>Privacy policy</privacy>."
-    }
-  },
-  "Member": {
-    "label": "Inspections",
-    "greeting": "Your inspections, newest first.",
-    "greetingEmpty": "No inspections yet. Start one from photos of the load.",
-    "newInspection": "New inspection",
-    "listLabel": "My inspections",
-    "loading": "Loading inspections…",
-    "allowance": "Photo analyses today: {used} of {quota}",
-    "allowanceShared": "Photo analyses today (shared by the demo accounts): {used} of {quota}",
-    "demoMode": "Photo analysis is in demo mode: use the sample photos.",
-    "explorerHint": "Or build a load by hand in the explorer, at no cost.",
-    "listEmpty": "None yet.",
-    "trySample": "See a result with a sample photo"
-  },
-  "NewInspection": {
-    "label": "New inspection",
-    "title": "Photos, weight and truck: the inspection flow opens here next.",
-    "sentence": "Until then, build the load in the explorer or open an example; both simulate live.",
-    "explorer": "Open the explorer",
-    "examples": "See the examples"
-  },
-  "Inspection": {
-    "label": "Inspection",
-    "back": "All inspections",
-    "untitled": "Untitled inspection",
-    "notFound": "This inspection does not exist or you cannot see it.",
-    "rows": {
-      "author": "Driver",
-      "organization": "Organization",
-      "created": "Created",
-      "truck": "Truck",
-      "weight": "Cargo weight",
-      "status": "Status",
-      "situations": "Situations passed",
-      "plate": "Plate",
-      "notes": "Notes"
-    },
-    "asLoaded": "As loaded",
-    "fixed": "With the fix",
-    "fixLabel": "Fix",
-    "fixPasses": "The fix passes in simulation.",
-    "fixFails": "The fix does not pass yet.",
-    "changes": "Changes",
-    "openEditor": "Open in the editor",
-    "openReplay": "Replay",
-    "openLab": "Live lab",
-    "status": {
-      "draft": "Draft",
-      "analyzed": "Analyzed",
-      "confirmed": "Confirmed",
-      "simulated": "Simulated"
-    },
-    "verdict": {
-      "pass": "Passes",
-      "warning": "Warning",
-      "fail": "Fails",
-      "none": "Not simulated"
-    },
-    "fixedTo": "Fix simulated, no new photo yet",
-    "situations": "Holds in {passed} of {total}",
-    "change": {
-      "straps": "{unit}: {from} → {to} straps",
-      "restraint": "Restraint: {from} → {to}",
-      "units": "Units: {from} → {to}"
-    },
-    "weightKg": "{weight} kg",
-    "notSimulated": "This inspection has not been simulated yet.",
-    "photo": "Photo ({position})",
-    "weightSource": {
-      "measured": "typed",
-      "invoice": "from the invoice",
-      "estimated": "estimated",
-      "illustrative": "illustrative invoice weight (not read from the photo)"
-    },
-    "reinspectionOf": "← The first inspection (before the fix)",
-    "reinspection": "New photo after the fix: {verdict}"
-  },
-  "Org": {
-    "label": "Organization",
-    "title": "Every inspection of {org}.",
-    "noOrg": "Your account is not a manager of an organization.",
-    "typeInsurer": "Insurer",
-    "typeCarrier": "Carrier",
-    "inspectionsLabel": "All inspections",
-    "summary": "{total} inspections · {failing} fail as loaded · {fixed} fixed",
-    "columns": {
-      "date": "Date",
-      "driver": "Driver",
-      "load": "Load",
-      "truck": "Truck",
-      "weight": "Weight",
-      "asLoaded": "As loaded",
-      "fixed": "Fix"
-    },
-    "filterAll": "All",
-    "filterFail": "Fails as loaded",
-    "filterFixed": "Fixed",
-    "filterPass": "Passes",
-    "filterLabel": "Show",
-    "driverFilter": "Driver",
-    "allDrivers": "All drivers",
-    "membersLabel": "Members",
-    "memberColumns": {
-      "name": "Name",
-      "role": "Role",
-      "inspections": "Inspections",
-      "last": "Last inspection"
-    },
-    "roles": {
-      "member": "Driver",
-      "org_admin": "Manager"
-    },
-    "inviteLabel": "Invite",
-    "inviteEmail": "Email",
-    "inviteRole": "Role",
-    "inviteSend": "Send invitation",
-    "inviteSent": "Invitation sent to {email}.",
-    "inviteDemo": "Demo accounts cannot send invitations.",
-    "pendingLabel": "Pending invitations",
-    "none": "None.",
-    "loading": "Loading the organization…",
-    "errors": {
-      "invalid_email": "Enter a valid email.",
-      "failed": "Could not send the invitation."
-    }
-  },
-  "Admin": {
-    "label": "Platform",
-    "title": "Usage this month: {spend} of {cap}.",
-    "loading": "Loading usage…",
-    "forbidden": "This page is only for the platform admin.",
-    "capLabel": "Monthly budget",
-    "killSwitch": "Kill switch",
-    "killOn": "On: every photo analysis answers in demo mode.",
-    "killOff": "Off: photo analysis runs within quota and budget.",
-    "turnOn": "Turn on",
-    "turnOff": "Turn off",
-    "settingsLabel": "Limits",
-    "cap": "Monthly cap (US$)",
-    "defaultQuota": "Analyses per user per day",
-    "demoQuota": "Demo pool per day",
-    "save": "Save",
-    "saved": "Saved.",
-    "totals": {
-      "users": "Users",
-      "organizations": "Organizations",
-      "inspections": "Inspections",
-      "analysesMonth": "Billed analyses this month",
-      "cachedMonth": "Cached analyses this month",
-      "analysesToday": "Billed analyses today"
-    },
-    "dailyLabel": "Daily cost",
-    "noUsage": "No recorded usage this month.",
-    "usersLabel": "Users",
-    "userColumns": {
-      "user": "User",
-      "orgs": "Organizations",
-      "inspections": "Inspections",
-      "today": "Today",
-      "month": "Month",
-      "cost": "Cost",
-      "quota": "Daily quota",
-      "status": "Access"
-    },
-    "orgsLabel": "Organizations",
-    "orgColumns": {
-      "name": "Name",
-      "type": "Type",
-      "members": "Members",
-      "inspections": "Inspections",
-      "cost": "Cost this month",
-      "quota": "Daily quota"
-    },
-    "default": "default",
-    "block": "Block",
-    "unblock": "Unblock",
-    "blocked": "Blocked",
-    "active": "Active",
-    "demo": "demo",
-    "on": "On",
-    "off": "Off"
   },
   "Flow": {
     "steps": {
@@ -2318,7 +1941,8 @@
       "advice": "Advice: changes no physics, protects the straps and the cargo.",
       "finding": "Finding the smallest fix and testing it in the 7 situations…",
       "find": "Find the fix",
-      "holdsOnly": "With these changes the load arrives intact, but it still breaks a rule: see the checklist of the fixed version."
+      "holdsOnly": "With these changes the load arrives intact, but it still breaks a rule: see the checklist of the fixed version.",
+      "noStored": "No fix was computed in advance for this load under these rules."
     },
     "sim": {
       "open": "Open the simulation",
@@ -2506,434 +2130,18 @@
       "dangerousMeaning": "Risk of losing the cargo: traffic is in direct danger. The truck is stopped until it is fixed."
     }
   },
-  "Manager": {
-    "label": "Organization",
-    "tabs": {
-      "overview": "Overview",
-      "alerts": "Alerts",
-      "inspections": "Inspections",
-      "team": "Team and policies",
-      "nav": "Organization sections"
-    },
-    "loading": "Loading…",
-    "overview": {
-      "title": "Where the risk is in {org}.",
-      "headline": "{open, plural, =0 {In this period, no load is waiting for a fix.} one {In this period, # load failed and has no proven fix.} other {In this period, # loads failed and have no proven fix.}}",
-      "headlineAlerts": "{count, plural, =0 {No open alerts.} one {# alert in all: a load with no proven fix after {hours} hours, from any date.} other {# alerts in all: loads with no proven fix after {hours} hours, from any date.}}",
-      "period": "Period",
-      "days": "{days, plural, one {# day} other {Last # days}}",
-      "tiles": {
-        "inspections": "Inspections",
-        "approved": "Approved",
-        "holds_noncompliant": "Holds, out of compliance",
-        "fails": "Does not arrive intact",
-        "proven": "Fixed and proven",
-        "noFix": "Failed, no proven fix",
-        "alerts": "Alerts"
-      },
-      "ofSimulated": "{share} of simulated loads",
-      "provenOf": "{proven} of {total} that needed a fix",
-      "noneNeeded": "No load needed a fix",
-      "pending": "{count, plural, one {# not simulated yet} other {# not simulated yet}}",
-      "reinspections": "{count, plural, one {# re-inspection} other {# re-inspections}}",
-      "trend": "Weekly trend",
-      "trendSentence": "First inspections each week, by result (Monday to Sunday, Brasília time).",
-      "week": "Week of {date}",
-      "failures": "Most common failures",
-      "failuresSentence": "Share of the loads that needed a fix.",
-      "noFailures": "No failures in this period.",
-      "physics": "Physics",
-      "rule": "Rule",
-      "drivers": "Per driver",
-      "driverColumns": {
-        "driver": "Driver",
-        "inspections": "Inspections",
-        "failureRate": "Failure rate",
-        "proven": "Fixes proven",
-        "open": "No proven fix",
-        "empty": "No driver has made an inspection in this period."
-      },
-      "definitions": "How we count: each load counts once, as first loaded; its re-inspection is the proof of the fix. Fixed and proven means a new photo of the fixed load was approved.",
-      "seeAlerts": "See the alerts",
-      "seeInspections": "See them in the table"
-    },
-    "alerts": {
-      "title": "Loads waiting for a fix.",
-      "sentence": "Failed or out of compliance, with no proven fix after {hours, plural, one {# hour} other {# hours}}. A new approved photo of the fixed load closes the alert.",
-      "none": "No alerts: every load that failed has a proven fix, or is newer than {hours, plural, one {# hour} other {# hours}}.",
-      "open": "{hours, plural, one {Open # hour} other {Open # hours}}",
-      "openDays": "{days, plural, one {Open # day} other {Open # days}}",
-      "fixSimulated": "Fix simulated, no new photo yet",
-      "noFixYet": "No fix applied",
-      "changeN": "Change the alert time in Team and policies.",
-      "badge": "{count, plural, one {# alert} other {# alerts}}"
-    },
-    "table": {
-      "title": "Every inspection.",
-      "search": "Search load, driver or id",
-      "from": "From",
-      "to": "To",
-      "driver": "Driver",
-      "state": "Result",
-      "truck": "Truck",
-      "cargo": "Cargo",
-      "failure": "Failure type",
-      "any": "Any",
-      "clear": "Clear filters",
-      "export": "Export CSV",
-      "exporting": "Exporting…",
-      "results": "{total, plural, =0 {No inspection matches} one {# inspection} other {# inspections}}",
-      "page": "Page {page} of {pages}",
-      "prev": "Previous",
-      "next": "Next",
-      "states": {
-        "approved": "Approved",
-        "holds_noncompliant": "Holds, out of compliance",
-        "fails": "Does not arrive intact",
-        "proven": "Fixed and proven",
-        "open": "Needs a fix",
-        "pending": "Not simulated"
-      },
-      "reinspection": "Re-inspection",
-      "columns": {
-        "date": "Date",
-        "driver": "Driver",
-        "load": "Load",
-        "truck": "Truck",
-        "cargo": "Cargo",
-        "weight": "Weight",
-        "result": "Result",
-        "failures": "Failures"
-      },
-      "filtersLabel": "Filters",
-      "empty": "No inspections yet. Invite your drivers under Team and policies; their inspections appear here.",
-      "emptyFiltered": "No inspection matches these filters."
-    },
-    "team": {
-      "policies": "Policies",
-      "policiesSentence": "Rules your drivers' inspections follow. They are enforced by the server, not only on screen.",
-      "twoPhotos": "Require 2 photos",
-      "twoPhotosHint": "A load is not confirmed with fewer than 2 photos (the sample photos are exempt).",
-      "compliance": "No certificate when out of compliance",
-      "complianceHint": "On: a load that holds but breaks a rule gets no certificate. Off: it gets one that says it is out of compliance.",
-      "alertHours": "Alert after (hours)",
-      "alertHoursHint": "A load that failed and has no proven fix after this many hours becomes an alert.",
-      "save": "Save policies",
-      "saved": "Policies saved.",
-      "failed": "Could not save. Try again.",
-      "demo": "Demo accounts cannot change the policies."
-    },
-    "create": {
-      "title": "Create your organization.",
-      "sentence": "An insurer or a carrier: you become its manager, invite your drivers by email and see every inspection they make.",
-      "name": "Organization name",
-      "type": "Type",
-      "insurer": "Insurer",
-      "carrier": "Carrier",
-      "submit": "Create organization",
-      "creating": "Creating…",
-      "demo": "Demo accounts already belong to the demo organization.",
-      "member": "Your account is a member of {org}. Only its managers see this page.",
-      "errors": {
-        "invalid_name": "Enter the organization's name.",
-        "failed": "Could not create it. Try again."
-      }
-    },
-    "failures": {
-      "unit_slid": "Slides on the deck",
-      "unit_hit_headboard": "Hits the cab",
-      "headboard_overloaded": "Front wall overloaded",
-      "unit_left_bed": "Falls off the truck",
-      "unit_tilted": "Tips over",
-      "unit_rolled": "Rolls",
-      "lashing_broke": "A strap breaks",
-      "lashing_overloaded": "Strap past its capacity",
-      "devices_allowed": "Ropes used as lashing",
-      "safety_factor": "Straps too weak",
-      "four_terminals": "Fewer than 4 lashing points",
-      "anchoring": "Hooked to the wooden floor",
-      "diagonals_for_gaps": "Room to slide, no diagonals",
-      "above_headboard": "Above the headboard",
-      "axle": "Axle over the limit",
-      "payload": "Over the payload",
-      "gross": "Over the gross weight",
-      "height": "Too tall",
-      "width": "Too wide",
-      "overhang": "Sticks out past the deck",
-      "aggregate_wll": "Tiedowns under half the weight",
-      "min_tiedowns": "Too few tiedowns",
-      "front_end_structure": "Headboard too low or weak",
-      "van_contained": "Room to move in the van",
-      "rolling_articles": "Could roll, no chocks",
-      "metal_coils": "Coil without cradle and chains",
-      "machinery": "Machine with under 4 tiedowns",
-      "anchor_points": "Hooked to the wooden floor",
-      "us_axle": "Axle over the federal limit",
-      "us_gross": "Over 80,000 lb",
-      "bridge": "Over the bridge formula",
-      "eu_forward": "Not held forward (EU)",
-      "eu_sideways": "Not held sideways (EU)",
-      "eu_rearward": "Not held rearward (EU)",
-      "eu_tipping": "Can tip over (EU)",
-      "eu_body_strength": "Code L curtains relied on",
-      "eu_headboard_height": "Above the headboard (EU)",
-      "eu_devices": "Unrated lashings (EU)",
-      "eu_lashing_points": "Lashing points too weak",
-      "eu_axle": "Axle over the EU limit",
-      "eu_gross": "Over the EU gross weight",
-      "eu_driving_share": "Too little on the driving axle",
-      "eu_height": "Above 4.00 m",
-      "eu_width": "Wider than 2.55 m",
-      "eu_length": "Over the EU length",
-      "diagonals_open_body": "Open body without diagonals",
-      "headboard_strength": "Headboard too weak",
-      "wll_criterion": "Tiedown past its WLL"
-    }
-  },
-  "Audit": {
-    "title": "Audit trail",
-    "sentence": "What the AI read, what the driver changed, and who did what, when.",
-    "reading": "AI reading and the confirmed load",
-    "readingModel": "Read by {model}",
-    "readingSample": "Sample photo: its reading was recorded once",
-    "columns": {
-      "field": "What",
-      "ai": "AI reading",
-      "driver": "Confirmed by the driver"
-    },
-    "fields": {
-      "truck_size": "Truck",
-      "truck_body": "Body",
-      "units": "Units",
-      "cargo": "Cargo",
-      "straps": "Lashings",
-      "restraint": "Securing",
-      "weight": "Weight"
-    },
-    "changed": "Changed",
-    "notRead": "Never read from a photo",
-    "weightBy": "{kg} kg, {source}",
-    "edits": "Driver's edits to the reading",
-    "noEdits": "Confirmed as read, without changes.",
-    "noReading": "No AI reading: the load was entered by hand.",
-    "edit": {
-      "unit_added": "Added {unit} ({cargo})",
-      "unit_removed": "Removed {unit} ({cargo})",
-      "unit_cargo": "{unit}: {from} → {to}",
-      "unit_moved": "Moved {unit} {distance} m",
-      "unit_resized": "Resized {unit}",
-      "unit_stacking": "Changed what {unit} stands on",
-      "unit_straps": "{unit}: {from} → {to} straps",
-      "truck": "Truck {field}: {from} → {to}",
-      "restraint": "Securing: {from} → {to}"
-    },
-    "events": {
-      "created": "Inspection created",
-      "photo_added": "Photo added ({position})",
-      "photo_removed": "Photo removed",
-      "analyzed": "Photos read by the AI",
-      "invoice_read": "Weight read from the invoice",
-      "load_confirmed": "Load confirmed",
-      "simulated": "Simulated: {passed} of {total} situations hold",
-      "fix_simulated": "Fix found and simulated ({changes, plural, one {# change} other {# changes}})",
-      "reinspected": "New photo taken after the fix",
-      "shared": "Public link shared",
-      "unshared": "Public link turned off",
-      "certificate_issued": "Certificate {id} issued",
-      "country_changed": "Rules switched to {country, select, US {the United States} other {Brazil}}",
-      "author_deleted": "The author deleted their account; the inspection stays with the organization, without their name or email"
-    },
-    "weightSource": {
-      "measured": "typed",
-      "invoice": "from the invoice",
-      "estimated": "estimated"
-    },
-    "system": "System",
-    "changesCount": "{count, plural, one {# change to the previous load} other {# changes to the previous load}}"
-  },
-  "Certificate": {
-    "label": "Load certificate",
-    "get": "Get the certificate",
-    "open": "Open the certificate",
-    "issuing": "Issuing…",
-    "notYet": {
-      "not_simulated": "The certificate comes once the load is simulated.",
-      "fails_no_proven_fix": "No certificate yet: the load does not arrive intact. Fix it and prove it with a new photo.",
-      "out_of_compliance": "No certificate: the load is out of compliance, and your organization issues none for that."
-    },
-    "states": {
-      "approved": "Approved: arrives intact and complies",
-      "fixed_and_proven": "Fixed and proven: a new photo of the fixed load passes",
-      "holds_noncompliant": "Holds, but out of compliance"
-    },
-    "title": "Load certificate {id}",
-    "issued": "Issued {date}",
-    "inspected": "Inspected {date}",
-    "proven": "Fix proven {date}",
-    "organization": "Organization",
-    "truck": "Truck",
-    "cargo": "Cargo",
-    "cargoLine": "{weight} kg · {units, plural, one {# unit} other {# units}} · {source}",
-    "results": "Situations",
-    "resultsLine": "Holds in {passed} of {total}",
-    "checks": "Checks",
-    "axles": "Axle loads",
-    "axleLine": "{group}: {load} t of {limit} t",
-    "hash": "Content hash (SHA-256)",
-    "verify": "Verify at",
-    "scan": "Scan to verify",
-    "pdf": "Download PDF",
-    "pdfMaking": "Making the PDF…",
-    "revoked": "This certificate was replaced: the load was confirmed again.",
-    "notAuthentic": "This record no longer matches its hash.",
-    "notFound": "This certificate does not exist or you cannot see it.",
-    "situation": {
-      "pass": "holds",
-      "warning": "holds, with a warning",
-      "fail": "fails"
-    },
-    "check": {
-      "pass": "passes",
-      "fail": "fails",
-      "to_confirm": "to confirm",
-      "not_applicable": "not applicable"
-    },
-    "photo": "Photo",
-    "fileName": "securecargo-certificate-{id}.pdf",
-    "back": "Back to the inspection",
-    "checkNames": {
-      "devices_allowed": "Allowed lashing devices (no ropes)",
-      "safety_factor": "Lashing strength, 2× the weight",
-      "four_terminals": "4 lashing points per unit",
-      "anchoring": "Anchored to the metal frame",
-      "diagonals_for_gaps": "Diagonals where the load can slide",
-      "above_headboard": "Nothing above the headboard can slide",
-      "axle": "Axle loads",
-      "payload": "Payload",
-      "gross": "Gross weight",
-      "height": "Height, 4.40 m",
-      "width": "Width, 2.60 m",
-      "overhang": "Cargo within the deck",
-      "headboard_height": "Headboard height",
-      "diagonals_open_body": "Diagonals on an open body",
-      "headboard_strength": "Headboard strength",
-      "wll_criterion": "Tiedowns within their WLL"
-    },
-    "issuedLabel": "Issued",
-    "inspectedLabel": "Inspected",
-    "provenLabel": "Fix proven",
-    "disclaimerText": "SecureCargo is a decision-support tool, not an engineering certification. This record states what the physics simulation and the rule checks found for the load as photographed and confirmed by the driver."
-  },
-  "Verify": {
-    "label": "Certificate verification",
-    "checking": "Checking…",
-    "valid": "Authentic certificate.",
-    "validSentence": "SecureCargo issued this certificate, and its record has not changed since.",
-    "revoked": "Replaced certificate.",
-    "revokedSentence": "This certificate is authentic but was replaced: the load was confirmed again after it was issued.",
-    "invalid": "This record does not match its hash.",
-    "invalidSentence": "Do not rely on it. Ask the carrier for a new certificate.",
-    "notFound": "No certificate with this number.",
-    "notFoundSentence": "Check the number on the paper: SC- then two groups of four characters.",
-    "id": "Certificate",
-    "issued": "Issued",
-    "inspected": "Inspected",
-    "result": "Result",
-    "situations": "Situations",
-    "situationsLine": "Holds in {passed} of {total}",
-    "checksFailed": "{count, plural, =0 {Every rule passes} one {# rule fails} other {# rules fail}}",
-    "issuer": "Organization",
-    "truck": "Truck",
-    "hash": "Content hash (SHA-256)",
-    "hashHint": "It must match the hash printed on the certificate.",
-    "minimal": "This public page shows only whether the certificate is authentic and a short summary. The full record is with the organization that issued it.",
-    "disclaimerText": "SecureCargo is a decision-support tool, not an engineering certification. This record states what the physics simulation and the rule checks found for the load as photographed and confirmed by the driver."
-  },
-  "OrgChoice": {
-    "label": "Welcome",
-    "title": "How will you use SecureCargo?",
-    "sentence": "Inspections belong to a company. Join yours, or create it.",
-    "invited": "I was invited by my company",
-    "invitedNote": "Your manager sent an invitation to your email.",
-    "create": "Create my company",
-    "createNote": "An insurer or a carrier. You become its manager and invite your drivers.",
-    "back": "Back",
-    "invitedTitle": "Your invitations",
-    "pending": "Invitations for {email}:",
-    "accept": "Join {org}",
-    "joining": "Joining…",
-    "none": "No invitation for {email} yet. Ask your manager to invite this email, then open the link in the invitation email or come back here.",
-    "check": "Check again",
-    "failed": "Could not join. Try again.",
-    "admin": "Platform admin: open the admin page"
-  },
   "Legal": {
     "updated": "Last updated: {date}",
     "notReviewed": "Prepared for a hackathon project; not reviewed by a lawyer.",
     "onThisPage": "On this page"
   },
-  "Contact": {
-    "label": "Contact",
-    "title": "Contact us.",
-    "description": "Write to the SecureCargo team: questions, insurers and carriers, partnerships, press, privacy requests or a problem to report.",
-    "intro": "Questions, partnerships, press or a privacy request: write to us here and we answer by email.",
-    "name": "Name",
-    "email": "Email",
-    "emailHint": "We reply to this address.",
-    "subject": "Subject",
-    "subjectPlaceholder": "Choose a subject",
-    "subjects": {
-      "general": "General question",
-      "insurers": "Insurers and carriers",
-      "partnership": "Partnership",
-      "press": "Press",
-      "privacy": "Privacy or data request",
-      "problem": "Report a problem"
-    },
-    "message": "Message",
-    "messageCount": "{count} of {max} characters",
-    "honeypot": "Leave this field empty",
-    "send": "Send",
-    "sending": "Sending…",
-    "verifying": "Checking that you are not a robot…",
-    "privacyNote": "We use what you send only to answer you. <link>Privacy policy</link>.",
-    "success": {
-      "title": "Message sent.",
-      "body": "Thank you, {name}. We will reply to {email}.",
-      "again": "Send another message"
-    },
-    "errors": {
-      "invalid_name": "Enter your name, up to 100 characters.",
-      "invalid_email": "Enter a valid email address, so we can reply.",
-      "invalid_subject": "Choose a subject.",
-      "invalid_message": "Write a message of 10 to 2,000 characters.",
-      "html_not_allowed": "Write the message as plain text, without HTML or links in angle brackets.",
-      "turnstile_failed": "We could not confirm you are not a robot. Wait for the check to finish and send again.",
-      "turnstile_unavailable": "The anti-spam check did not load. Turn off a blocker for challenges.cloudflare.com or try another browser.",
-      "rate_limited": "Too many messages at once. Wait a minute and try again.",
-      "contact_hourly_limit": "You can send up to 5 messages an hour. Please try again later.",
-      "send_failed": "Your message could not be sent. Please try again in a few minutes.",
-      "contact_unavailable": "The contact form is not available right now. Please try again later.",
-      "network": "We could not reach the server. Check your connection and try again.",
-      "unknown": "Something went wrong. Please try again."
-    }
-  },
-  "Account": {
-    "delete": {
-      "title": "Delete your account?",
-      "personal": "Inspections you made outside an organization are deleted, with their photos and invoice photos.",
-      "org": "Inspections you made for an organization stay with it for its records, without your name or email.",
-      "orgNamed": "Inspections you made for {org} stay with it for its records, without your name or email.",
-      "final": "Your sign-in, saved trucks and membership are deleted. This cannot be undone.",
-      "word": "DELETE",
-      "typeToConfirm": "Type <word></word> to confirm",
-      "cancel": "Cancel",
-      "confirm": "Delete my account",
-      "deleting": "Deleting…",
-      "error": "The account could not be deleted. Nothing was lost; try again in a minute.",
-      "errorRetry": "Your data was deleted, but closing the account failed. Try again.",
-      "doneTitle": "Your account was deleted.",
-      "doneBody": "Signing you out…"
-    }
+  "Samples": {
+    "metaTitle": "Sample inspections · SecureCargo",
+    "label": "Sample inspections",
+    "title": "Finished inspections, from real photos",
+    "intro": "Six real photographs of loads, each already read, simulated in the seven situations and, where it needed one, given the smallest fix that passes. Pick one to see its result. Everything on this page was computed in advance.",
+    "computed": "This result was computed in advance and is read from a file: nothing was uploaded or simulated now.",
+    "back": "All samples",
+    "failed": "This sample could not be loaded."
   }
 }

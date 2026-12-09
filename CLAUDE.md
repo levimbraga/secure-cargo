@@ -1,5 +1,11 @@
 # CLAUDE.md — SecureCargo (Hack Brasil 2026, Logistics & Automation track)
 
+> **Status (December 2026):** the project is no longer developed. The deployed site is a static showcase:
+> sample inspections, gallery, replays and the live lab, all read from `frontend/public/demo/`. Sign-in,
+> photo and invoice analysis, the explorer, saved inspections, dashboards, certificates and the contact
+> form were removed from the frontend, and the API (Worker, containers, D1, R2) was shut down. The rest of
+> this file describes the system as it was built.
+
 Repository: github.com/levimbraga/secure-cargo. Product name: SecureCargo ("Carga Segura" in the pt-BR UI).
 Domain: securecargo.app (Cloudflare Registrar/DNS). `securecargo.app` = landing, `securecargo.app/app` = app,
 `api.securecargo.app` = backend.

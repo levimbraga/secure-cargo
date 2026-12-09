@@ -33,7 +33,7 @@ export default defineConfig({
   ],
   webServer: {
     command: `pnpm exec next start -p ${PORT}`,
-    url: `http://localhost:${PORT}/app`,
+    url: `http://localhost:${PORT}/app/examples`,
     reuseExistingServer: !process.env.CI,
     timeout: 60_000,
   },

@@ -613,10 +613,14 @@ function FixPanel({
             <button type="button" onClick={onShowFixed} className={pill({ className: "h-14 px-6 text-base" })} data-testid="apply-fix">
               {t("simulate")}
             </button>
-          ) : (
+          ) : onApplyFix ? (
             <button type="button" onClick={onApplyFix} className={pill({ className: "h-14 px-6 text-base" })} data-testid="find-fix">
               {t("find")}
             </button>
+          ) : (
+            <p className="type-body text-gray" data-testid="no-stored-fix">
+              {t("noStored")}
+            </p>
           )}
           {onReinspect && (
             <button type="button" onClick={onReinspect} className={pill({ variant: "secondary", className: "h-14 px-6 text-base" })} data-testid="reinspect">

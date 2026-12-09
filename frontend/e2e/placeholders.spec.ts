@@ -18,27 +18,16 @@ for (const prefix of ["", "/pt-BR"]) {
   const language = prefix ? "pt-BR" : "en";
 
   test(`${language}: the public pages render every placeholder`, async ({ page }) => {
-    for (const path of ["", "/app", "/app/examples", "/app/explorer", "/app/trucks", "/app/new"]) {
+    for (const path of ["", "/app/examples", "/app/new", "/methodology", "/rules", "/privacy", "/terms", "/cookies"]) {
       await page.goto(`${prefix}${path || "/"}`);
       await page.waitForLoadState("networkidle").catch(() => undefined);
       await expectNoPlaceholder(page, `${prefix}${path}`);
     }
   });
 
-  test(`${language}: the truck cards and the result render every placeholder`, async ({ page }) => {
+  test(`${language}: a sample's result renders every placeholder`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto(`${prefix}/app/new?sample=crates-ropes`);
-    const flow = page.getByTestId("new-inspection");
-    await expect(flow).toHaveAttribute("data-flow-step", "truck", { timeout: 20_000 });
-    await expect(page.getByTestId("truck-caption").first()).toBeVisible();
-    await expectNoPlaceholder(page, "size cards");
-    // The AI's picks: the sample's result is precomputed for that truck (CI has no API).
-    await page.locator('[data-testid^="size-"]', { hasText: /AI pick|IA/ }).click();
-    await expectNoPlaceholder(page, "body cards");
-    await page.locator('[data-testid^="style-"]', { hasText: /AI pick|IA/ }).click();
-    await expect(flow).toHaveAttribute("data-flow-step", "weight");
-    await expectNoPlaceholder(page, "weight");
-    await page.getByTestId("weight-next").click();
     await expect(page.getByTestId("inspection-result")).toBeVisible({ timeout: 20_000 });
     await expectNoPlaceholder(page, "result");
     // Country names in the page's language ("Brazil" in English, "Brasil" in Portuguese).
@@ -68,7 +57,5 @@ for (const prefix of ["", "/pt-BR"]) {
       await expect(panel.getByTestId("what-went-wrong")).toBeVisible();
       await expectNoPlaceholder(page, `situation ${await tab.getAttribute("data-sim-situation")}`);
     }
-    await panel.getByTestId("try-another").locator("summary").click();
-    await expectNoPlaceholder(page, "try another situation");
   });
 }

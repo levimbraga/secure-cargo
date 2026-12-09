@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "SecureCargo",
     short_name: "SecureCargo",
     description: "Physics-tested cargo securement.",
-    start_url: "/app",
+    start_url: "/",
     display: "standalone",
     background_color: "#F8F8F3",
     theme_color: "#F8F8F3",

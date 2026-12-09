@@ -4,8 +4,8 @@ import { Link } from "@/i18n/navigation";
 import type { DemoId } from "@/lib/demo";
 import { demoSummary } from "@/lib/demo-summaries";
 
-/** The three ways into an example: its replay, the live lab, the explorer. Each is 44 px tall on phones. */
-export function ExampleLinks({ id, explorer, fixedExplorer }: { id: DemoId; explorer: string; fixedExplorer?: string }) {
+/** The two ways into an example: its replay and the live lab. Each is 44 px tall on phones. */
+export function ExampleLinks({ id }: { id: DemoId }) {
   const t = useTranslations("Gallery");
   const scenario = useTranslations("Scenario");
   const title = scenario(`titles.${id}`);
@@ -19,14 +19,6 @@ export function ExampleLinks({ id, explorer, fixedExplorer }: { id: DemoId; expl
       <Link href={`/app/lab/${id}`} aria-label={t("labName", { title })} className={link}>
         {t("lab")}
       </Link>
-      <Link href={`/app/explorer?${explorer}`} aria-label={t("explorerName", { title })} className={link}>
-        {t("explorer")}
-      </Link>
-      {fixedExplorer && (
-        <Link href={`/app/explorer?${fixedExplorer}`} aria-label={t("explorerFixedName", { title })} className={link}>
-          {t("explorerFixed")}
-        </Link>
-      )}
     </span>
   );
 }
@@ -35,7 +27,7 @@ export function ExampleLinks({ id, explorer, fixedExplorer }: { id: DemoId; expl
  * The examples as rows: title and trip on the left (two lines on a phone), the ways into the
  * example under them on a phone and beside them on wider screens.
  */
-export function ExampleRows({ ids, explorer }: { ids: readonly DemoId[]; explorer: Record<string, string> }) {
+export function ExampleRows({ ids }: { ids: readonly DemoId[] }) {
   const scenario = useTranslations("Scenario");
   return (
     <ul className="border-b border-hairline">
@@ -50,7 +42,7 @@ export function ExampleRows({ ids, explorer }: { ids: readonly DemoId[]; explore
               {scenario(`events.${id}`, { speed: demoSummary(id).event.speed_kmh })}
             </span>
           </span>
-          <ExampleLinks id={id} explorer={explorer[id] ?? ""} />
+          <ExampleLinks id={id} />
         </li>
       ))}
     </ul>

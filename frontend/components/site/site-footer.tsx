@@ -8,7 +8,7 @@ import { REPOSITORY_URL } from "@/lib/site";
 type FooterLink = { href: string; label: string; external?: boolean };
 
 /**
- * Every page's footer: the wordmark, four columns (product, resources, legal, contact) and a
+ * Every page's footer: the wordmark, three columns (product, resources, legal) and a
  * bottom line with the disclaimer and the language switch. On a phone the columns stack.
  */
 export function SiteFooter() {
@@ -20,9 +20,8 @@ export function SiteFooter() {
       title: t("product"),
       links: [
         { href: "/#how-it-works", label: t("howItWorks") },
+        { href: "/app/new", label: t("samples") },
         { href: "/app/examples", label: t("examples") },
-        { href: "/app/explorer", label: t("explorer") },
-        { href: "/#insurers", label: t("insurers") },
       ],
     },
     {
@@ -41,7 +40,6 @@ export function SiteFooter() {
         { href: "/cookies", label: t("cookies") },
       ],
     },
-    { title: t("contact"), links: [{ href: "/contact", label: t("contactUs") }] },
   ];
 
   return (
@@ -53,7 +51,7 @@ export function SiteFooter() {
             <span className="font-serif text-[1.375rem] leading-none tracking-[-0.01em]">{t("wordmark")}</span>
           </p>
 
-          <nav aria-label={t("columns")} className="grid grid-cols-1 gap-x-16 gap-y-8 text-[0.8125rem] sm:grid-cols-2 md:grid-cols-4">
+          <nav aria-label={t("columns")} className="grid grid-cols-1 gap-x-16 gap-y-8 text-[0.8125rem] sm:grid-cols-3">
             {columns.map((column) => (
               <div key={column.title}>
                 <p className="font-medium">{column.title}</p>

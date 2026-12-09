@@ -6,12 +6,10 @@
  * Independent of the page's language: a pt-BR page may show US or EU rules. The physics is the
  * same; the rules and the units change (US: lb, ft/in, mph, lbf; EU: metric, lashings in daN).
  *
- * The visitor's choice is remembered in this browser. A new visitor reading the English site
- * from the United States or an EU member state starts in that mode (the `sc_geo` cookie set by
- * `proxy.ts` from Vercel's IP country header); everyone else starts in Brazil.
+ * The visitor's choice is remembered in this browser; a new visitor starts in Brazil. (The site
+ * no longer guesses the visitor's country from their IP: it sets no cookies.)
  */
 
-import { useLocale } from "next-intl";
 import { useCallback, useSyncExternalStore } from "react";
 
 export const COUNTRIES = ["BR", "US", "EU"] as const;
@@ -33,17 +31,8 @@ function stored(): Country | null {
   }
 }
 
-function geo(): Country | null {
-  if (typeof document === "undefined") return null;
-  const match = /(?:^|;\s*)sc_geo=(US|EU|BR)\b/.exec(document.cookie);
-  return match ? (match[1] as Country) : null;
-}
-
 /** The country a new visitor starts in. */
-export function defaultCountry(locale: string): Country {
-  const visitor = geo();
-  return locale === "en" && (visitor === "US" || visitor === "EU") ? visitor : "BR";
-}
+const DEFAULT_COUNTRY: Country = "BR";
 
 export function rememberCountry(country: Country): void {
   try {
@@ -65,10 +54,9 @@ function subscribe(onChange: () => void): () => void {
 
 /** The visitor's country (remembered in this browser, else the default), and a setter. */
 export function useCountry(): [Country, (country: Country) => void] {
-  const locale = useLocale();
   const country = useSyncExternalStore(
     subscribe,
-    () => stored() ?? defaultCountry(locale),
+    () => stored() ?? DEFAULT_COUNTRY,
     () => "BR" as Country,
   );
   const choose = useCallback((value: Country) => rememberCountry(value), []);

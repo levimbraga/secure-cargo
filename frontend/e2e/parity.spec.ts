@@ -35,18 +35,3 @@ for (const id of DEMO_IDS) {
     });
   }
 }
-
-test("changing the strap count re-runs the braking scenario until it passes", async ({ page }) => {
-  await page.goto("/app/lab/emergency-braking?variant=as_loaded");
-  const lab = page.locator("[data-lab-state]");
-  await expect(lab).toHaveAttribute("data-lab-state", "ready", { timeout: 45_000 });
-  expect(JSON.parse((await lab.getAttribute("data-lab-result")) ?? "{}").status).toBe("fail");
-
-  // Two straps per pallet is what EN 12195-1 asks for here; the model of the changed load
-  // comes from the API, so this part is skipped when the API cannot be reached.
-  const api = await page.request.get(`${process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000"}/health`).catch(() => null);
-  test.skip(!api?.ok(), "the API is not reachable from this machine");
-
-  await page.getByTestId("lab-straps").fill("2");
-  await expect(lab).toHaveAttribute("data-lab-result", /"status":"pass"/, { timeout: 30_000 });
-});

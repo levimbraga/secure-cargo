@@ -16,7 +16,7 @@ import { REDUCED_MOTION } from "@/lib/use-media-query";
  * computer: on a phone or a tablet it waits, paused, for a tap on Play (`canAutostart`), and
  * never by itself when the visitor asked for less motion. A small play/pause replaces the
  * browser's controls.
- * The clip itself is a link to the same load, live in the explorer.
+ * The clip itself is a link to the same load in the live lab.
  */
 export function ExampleClip({
   clip,
@@ -26,11 +26,11 @@ export function ExampleClip({
 }: {
   /** Path without extension: `<clip>.webm`, `<clip>.mp4` and `<clip>.webp` exist. */
   clip: string;
-  /** Explorer query of this version. */
+  /** The live lab of this version (`/app/lab/<id>?variant=...`). */
   href: string;
   /** Short description of the clip for screen readers. */
   label: string;
-  /** Accessible name of the link to the explorer. */
+  /** Accessible name of the link to the lab. */
   linkLabel: string;
 }) {
   const t = useTranslations("Gallery");
@@ -101,7 +101,7 @@ export function ExampleClip({
 
   return (
     <div ref={frame} className="relative aspect-[16/10] w-full overflow-hidden rounded bg-surface">
-      <Link href={`/app/explorer?${href}`} aria-label={linkLabel} className="group absolute inset-0 block">
+      <Link href={href} aria-label={linkLabel} className="group absolute inset-0 block">
         {/* The poster first, so the frame never jumps; the video covers it once it has a frame. */}
         {/* eslint-disable-next-line @next/next/no-img-element -- a static WebP, no resizing needed */}
         <img

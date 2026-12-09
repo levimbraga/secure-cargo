@@ -2,128 +2,45 @@
   "privacy": {
     "label": "Legal",
     "title": "Privacy policy.",
-    "description": "What SecureCargo collects, why, who processes it, how long it is kept and how to exercise your rights under the LGPD and the GDPR.",
+    "description": "SecureCargo is a static showcase: it has no accounts, no forms and no uploads, and it collects no personal data.",
     "intro": [
-      "This policy explains, in plain language, what SecureCargo does with personal data. It is written for Brazil's General Data Protection Law (LGPD, Law 13.709/2018) and the EU General Data Protection Regulation (GDPR), and it describes what the system really does today."
+      "Since December 2026, SecureCargo is a static showcase of a project that is no longer developed. This page says what that means for your data: in short, the site collects none."
     ],
     "sections": [
       {
         "id": "who",
-        "heading": "Who we are",
+        "heading": "Who runs it",
         "body": [
-          "SecureCargo is run by Levi Braga, individual developer, Jundiaí, SP, Brazil, as a project for the Hack Brasil 2026 hackathon. For the personal data described here, Levi Braga is the controller (in the LGPD's words, the *controlador*).",
-          "To reach us about privacy, use the [contact form](/contact) and pick the subject **Privacy or data request**. The form is the only contact channel; we do not publish an email address."
+          "SecureCargo was built by Levi Braga, an individual developer in Brazil, for the Hack Brasil 2026 hackathon. To reach us about privacy, open an issue on [GitHub](https://github.com/levimbraga/secure-cargo/issues)."
         ]
       },
       {
         "id": "collect",
         "heading": "What we collect",
         "body": [
-          {
-            "list": [
-              "**Account:** your email address and name, your organization's name and type (insurer or carrier) and your role in it. Your password is handled by our sign-in provider, Clerk; we never see it. If a manager invites a colleague, we keep the invited email address until the invitation is used or expires.",
-              "**Demo visitors:** the demo buttons create no account. Your browser gets a random demo session and a sandbox, and nothing about you is asked.",
-              "**Inspections:** the photos of the load you take or upload (1 to 4), the truck you pick (body, size, dimensions, optional nickname in \"My trucks\"), the cargo weight, any notes, the readings and edits you confirm, the simulation results, the fix and the certificate. The plate field exists but is off unless your organization turns it on.",
-              "**Invoice photo:** if you choose \"Read from invoice\", we keep the photo of the invoice (DANFE) and the gross weight read from it. An invoice can show company names, tax numbers and addresses.",
-              "**Activity and usage:** an audit trail of each inspection (who created, edited, fixed or shared it, and when) and a record of each photo analysis (the AI model, the number of tokens and the estimated cost) to enforce quotas and the monthly budget.",
-              "**Contact form messages:** your name, the email address you want the reply sent to, the subject, the message, the page you wrote from, the site language and the date.",
-              "**IP address and technical data:** used for rate limits, anti-spam and abuse protection, and recorded for a short time in our providers' request logs. See \"How long we keep data\".",
-              "**Cookies and local storage:** listed on the [cookie page](/cookies)."
-            ]
-          },
-          "We remove the location (GPS) and other metadata (EXIF) from every photo, first on your phone before it is sent and again on our server before it is stored. Please avoid photographing faces or readable plates: they are not needed for the check."
+          "Nothing. The site has no sign-in, no contact form, no photo or invoice upload and no analytics. Every result it shows, the sample inspections included, was computed in advance and is read from a file.",
+          "Your browser keeps one item in its local storage, the rules you chose (Brazil, the United States or the European Union), so the choice survives a reload. It never leaves your browser: see the [cookie page](/cookies)."
         ]
       },
       {
-        "id": "why",
-        "heading": "Why we use it, and the legal basis",
+        "id": "hosting",
+        "heading": "Hosting",
         "body": [
-          {
-            "list": [
-              "**To provide the inspection service** (analysis, simulation, results, certificates, your organization's dashboard): performance of a contract (LGPD art. 7, V; GDPR art. 6(1)(b)).",
-              "**To keep the service secure and free of abuse** (sign-in, rate limits, Turnstile, audit trail): our legitimate interest (LGPD art. 7, IX; GDPR art. 6(1)(f)).",
-              "**To control costs** (quotas and the monthly budget for photo analysis): our legitimate interest in keeping a free service available.",
-              "**To answer your messages:** our legitimate interest in replying to you, or steps you asked for before a contract (LGPD art. 7, V and IX; GDPR art. 6(1)(b) and (f)). For privacy requests, also a legal obligation (LGPD art. 7, II; GDPR art. 6(1)(c)).",
-              "**Strictly necessary cookies:** they make sign-in and the demo work, so they need no consent."
-            ]
-          },
-          "We do not sell personal data, we do not use it for advertising, and we do not use it to train AI models. We do not make decisions about you based only on automated processing: a SecureCargo result is advice about a load, and the driver and the carrier decide."
+          "The site is served by Vercel. Like any web host, Vercel receives your IP address and the page you ask for in order to answer the request, and keeps them in its own short-lived request logs; we do not read or use them."
         ]
       },
       {
-        "id": "companies",
-        "heading": "When you use SecureCargo through your company",
+        "id": "before",
+        "heading": "Data from before December 2026",
         "body": [
-          "An insurer or a carrier can use SecureCargo for its drivers and inspectors. The organization's managers see every inspection of their organization, and they decide how those inspections are used. For that data we act on the organization's behalf, so some requests (for example, deleting an inspection your company must keep) may need to go through your company."
-        ]
-      },
-      {
-        "id": "processors",
-        "heading": "Who processes data for us",
-        "body": [
-          "We use these service providers (processors, or *operadores* in the LGPD), each under its own data processing terms:",
-          {
-            "list": [
-              "**Clerk** (United States): accounts, sign-in, organizations and invitations, and the sign-in emails. [Clerk privacy policy](https://clerk.com/legal/privacy)",
-              "**Cloudflare** (United States, global network): our API, the database (D1), the private photo storage (R2), the contact form's email (Email Service), Turnstile anti-spam and request logs. [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/) · [Turnstile privacy addendum](https://www.cloudflare.com/turnstile-privacy-policy/)",
-              "**Vercel** (United States): hosts the website and keeps short request logs. [Vercel privacy policy](https://vercel.com/legal/privacy-policy)",
-              "**Anthropic** (United States): the Claude model reads your load and invoice photos to suggest units, restraints and the gross weight. We use Anthropic's commercial API. Under its terms, Anthropic does not use API inputs or outputs to train its models by default, and deletes them within 30 days, except when it must keep them longer to enforce its usage policy or by law. [Is my data used for model training?](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training) · [How long Anthropic stores API data](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data) · [Anthropic commercial terms](https://www.anthropic.com/legal/commercial-terms)",
-              "**Google** (Gmail): the contact form's messages arrive in our mailbox there."
-            ]
-          }
-        ]
-      },
-      {
-        "id": "transfers",
-        "heading": "International transfers",
-        "body": [
-          "These providers process data in the United States and in other countries where they operate, so your data leaves Brazil and, for European visitors, the European Economic Area. We rely on the safeguards in their data processing terms, such as standard contractual clauses (LGPD art. 33; GDPR art. 46) and, where a provider is certified, the EU-U.S. Data Privacy Framework (GDPR art. 45)."
-        ]
-      },
-      {
-        "id": "retention",
-        "heading": "How long we keep data",
-        "body": [
-          {
-            "list": [
-              "**Demo sessions:** everything a demo visitor creates is deleted automatically 24 hours after it was created. The demo session cookie also expires after 24 hours. The pre-made demo inspections use sample photos and fictitious names and are kept.",
-              "**Accounts:** until you delete the account. Inspections, photos, invoice photos, results, certificates, trucks, the audit trail and usage records are kept while the account exists. When you delete it (see \"Your rights\"), inspections you made outside an organization are deleted with their photos, invoice photos and stored results; inspections you made for an organization stay with it, for its records, with your name and email removed and an entry \"author deleted their account\" in their history; the cost records of your photo analyses stay without any link to you, for the monthly budget; your saved trucks, your membership and your sign-in at Clerk are deleted. A certificate's public verification page stops working when its inspection is deleted.",
-              "**Photo analysis cache:** the AI's reading of a photo is kept, keyed by the photo's fingerprint (SHA-256), so the same photo is never paid for twice. It describes cargo, not people.",
-              "**Contact form messages:** we do not store them in our database. They are only emailed to us, and we delete them from our mailbox within 90 days after the conversation ends, unless we need them to handle a legal claim.",
-              "**Contact form counter:** to limit each address to 5 messages an hour we keep a keyed hash (HMAC) of your IP address, never the address itself, for at most 2 hours.",
-              "**Request logs:** Cloudflare keeps the API's logs for up to 7 days and Vercel keeps the website's logs for up to 1 hour on our plan.",
-              "**At Anthropic:** up to 30 days, as described above."
-            ]
-          }
-        ]
-      },
-      {
-        "id": "rights",
-        "heading": "Your rights",
-        "body": [
-          "You can ask us to confirm whether we process your data; to access it; to correct it; to delete it; to receive a copy in a portable format (JSON); to know who we share it with; to object to processing based on legitimate interest; and to withdraw any consent you gave. You can also complain to Brazil's data protection authority, the [ANPD](https://www.gov.br/anpd), or, in the EU, to your local supervisory authority.",
-          "**How:** to delete your account, open the account menu (your picture at the top of the app), choose **Delete my account** and type the confirmation word; it takes effect at once. For anything else, send the request through the [contact form](/contact) with the subject **Privacy or data request**, writing from the email address of your account so we can confirm it is you. We answer within 15 days. You can correct your name and your inspections yourself in the app."
-        ]
-      },
-      {
-        "id": "security",
-        "heading": "Security",
-        "body": [
-          "All traffic uses HTTPS. Photos are kept in a private bucket and are only served to people allowed to see them; every request is checked on the server (a driver sees only their own inspections, a manager only their organization's). Passwords are handled by Clerk. API keys and other secrets live only in our providers' secret stores. No system is perfectly secure; if a breach puts you at risk, we will tell you and the authorities as the law requires."
-        ]
-      },
-      {
-        "id": "children",
-        "heading": "Children",
-        "body": [
-          "SecureCargo is meant for professional use and is not intended for anyone under 18. We do not knowingly collect data from children."
+          "While the project was active, the site had accounts, a demo with sandboxes, photo analysis and a contact form. The accounts, inspections, photos, certificates, usage records and messages they produced have been deleted, together with the services that stored them."
         ]
       },
       {
         "id": "changes",
-        "heading": "Changes to this policy",
+        "heading": "Changes",
         "body": [
-          "If we change what we collect or why, we will update this page and the date at its top."
+          "If this page changes, the date at the top changes with it."
         ]
       }
     ]
@@ -131,83 +48,44 @@
   "terms": {
     "label": "Legal",
     "title": "Terms of use.",
-    "description": "The terms for using SecureCargo: a decision-support tool for cargo securement, not an engineering certification or legal advice.",
+    "description": "The terms for using the SecureCargo showcase: a decision-support demonstration, not an engineering certification.",
     "intro": [
-      "By using SecureCargo (the website at securecargo.app, the app and the API) you agree to these terms. If you do not agree, please do not use it."
+      "SecureCargo is a static showcase of a project that is no longer developed. You can read and use it freely, under these terms."
     ],
     "sections": [
       {
         "id": "what",
         "heading": "What SecureCargo is",
         "body": [
-          "SecureCargo is operated by Levi Braga, individual developer, Jundiaí, SP, Brazil.",
-          "SecureCargo checks whether a truck's cargo is well distributed and properly secured, using a photo or the data you enter, a physics simulation and a set of road-transport rules (Brazil, the United States or the European Union). [How we calculate](/methodology) explains the model and its limits.",
-          "**SecureCargo is a decision-support tool.** It is not an engineering certification, an inspection by an authority, an insurance assessment or legal advice. A SecureCargo certificate records what the tool computed; it does not certify that a load complies with the law."
+          "A demonstration of physics-tested cargo securement: sample loads, read from real photos and simulated with the MuJoCo physics engine in seven trip situations, checked against the rules of Brazil, the United States and the European Union, with the smallest fix that passes. Every result on the site was computed in advance."
         ]
       },
       {
         "id": "responsibility",
-        "heading": "Your responsibility",
+        "heading": "Not a certification",
         "body": [
-          "The driver and the carrier remain responsible for securing the load under the law that applies to the trip (in Brazil, among others, the Brazilian Traffic Code and CONTRAN Resolutions 945/2022 and 882/2021). Always check the load yourself, follow the manufacturer's limits for straps, chains and anchor points, and re-tighten restraints during the trip."
+          "SecureCargo is a decision-support tool, not an engineering certification and not legal advice. The person who loads and secures a truck, and the carrier, remain responsible for the load and for following the law. Do not use the examples on this site to decide how to secure a real load."
         ]
       },
       {
-        "id": "inputs",
-        "heading": "Results depend on what you give us",
+        "id": "code",
+        "heading": "The code",
         "body": [
-          "A result is only as good as the photo and the data entered. The AI can miss or misread straps, units or weights; a weight marked \"estimated\" is a guess, not a measurement. Review what was read and correct it before relying on the result. The simulation models a rigid load on a flat bed and does not cover every real situation."
-        ]
-      },
-      {
-        "id": "use",
-        "heading": "Acceptable use",
-        "body": [
-          {
-            "list": [
-              "Do not send spam, advertising or abusive messages through the contact form or any other feature.",
-              "Do not upload content you have no right to share, or photos of people's faces or readable plates.",
-              "Do not try to break, overload or get around the security, rate limits or quotas of the service, or access data that is not yours.",
-              "Do not use the service for anything illegal."
-            ]
-          },
-          "We may block an account or an address that breaks these rules."
-        ]
-      },
-      {
-        "id": "demo",
-        "heading": "Demo data resets",
-        "body": [
-          "The demo buttons give anyone access without an account. Anything created in a demo session is deleted automatically after 24 hours, and the demo organization can be reset at any time. Do not put real or sensitive information into a demo session."
-        ]
-      },
-      {
-        "id": "beta",
-        "heading": "Hackathon project, no warranty",
-        "body": [
-          "SecureCargo is a project built for the Hack Brasil 2026 hackathon and is in beta. It is provided \"as is\", without warranties of any kind, and it may change, stop working or be shut down without notice. To the extent the law allows, we are not liable for losses that come from using it or relying on its results. Nothing in these terms limits rights that consumer law gives you and that cannot be waived.",
-          "The source code is open (MIT license) on [GitHub](https://github.com/levimbraga/secure-cargo)."
-        ]
-      },
-      {
-        "id": "privacy",
-        "heading": "Privacy",
-        "body": [
-          "How we handle personal data is described in the [privacy policy](/privacy) and the [cookie page](/cookies)."
+          "The source code is public on [GitHub](https://github.com/levimbraga/secure-cargo) under the MIT license."
         ]
       },
       {
         "id": "law",
-        "heading": "Applicable law and changes",
+        "heading": "Law",
         "body": [
-          "These terms are governed by Brazilian law. We may update them; the date at the top of this page shows the current version."
+          "These terms are governed by Brazilian law."
         ]
       },
       {
         "id": "contact",
         "heading": "Contact",
         "body": [
-          "Questions about these terms: use the [contact form](/contact), the only contact channel."
+          "Questions or a problem you found: open an issue on [GitHub](https://github.com/levimbraga/secure-cargo/issues)."
         ]
       }
     ]
@@ -215,96 +93,38 @@
   "cookies": {
     "label": "Legal",
     "title": "Cookies.",
-    "description": "Every cookie and browser storage item SecureCargo uses. No analytics or advertising cookies.",
+    "description": "SecureCargo sets no cookies. One local storage item remembers the rules you chose.",
     "intro": [
-      "SecureCargo uses no analytics, advertising or tracking cookies. The cookies below make sign-in, the demo and security work, plus one that remembers a default. Because they are needed for the service you asked for, we do not show a consent banner."
+      "SecureCargo sets no cookies: no sign-in, no analytics, no advertising and no tracking. There is nothing to consent to, so there is no banner."
     ],
     "sections": [
-      {
-        "id": "list",
-        "heading": "Cookies",
-        "body": [
-          {
-            "table": {
-              "head": [
-                "Name",
-                "Set by",
-                "Purpose",
-                "Lasts"
-              ],
-              "rows": [
-                [
-                  "`sc_demo`",
-                  "SecureCargo API (api.securecargo.app)",
-                  "The demo session after \"Enter as demo driver\" or \"Enter as demo insurer\". HttpOnly: scripts cannot read it.",
-                  "24 hours"
-                ],
-                [
-                  "`sc_geo`",
-                  "SecureCargo website",
-                  "Your country (BR, US or EU only), from the country your connection appears to come from, so the rules switch starts on your region. No other location data is kept.",
-                  "30 days"
-                ],
-                [
-                  "`__client`",
-                  "Clerk (clerk.securecargo.app)",
-                  "Identifies your browser to the sign-in service and keeps you signed in. HttpOnly.",
-                  "Up to 400 days"
-                ],
-                [
-                  "`__client_uat`, `__client_uat_*`",
-                  "Clerk",
-                  "When you last signed in or out, so the site knows whether to ask for a fresh session.",
-                  "Up to 400 days"
-                ],
-                [
-                  "`__session`, `__session_*`",
-                  "Clerk",
-                  "Your current session token, sent to our API to prove who you are. Only when signed in.",
-                  "About 1 minute, renewed while you use the app"
-                ],
-                [
-                  "`__cf_bm`",
-                  "Cloudflare, on Clerk's sign-in domain",
-                  "Bot protection for the sign-in service.",
-                  "30 minutes"
-                ],
-                [
-                  "`_cfuvid`",
-                  "Cloudflare, on Clerk's sign-in domain",
-                  "Rate limiting for the sign-in service.",
-                  "Until you close the browser"
-                ]
-              ]
-            }
-          },
-          "Clerk's cookies are set on the app pages (under /app), where sign-in lives; the landing page and the legal pages set only `sc_geo`."
-        ]
-      },
       {
         "id": "storage",
         "heading": "Local storage",
         "body": [
           {
-            "list": [
-              "`securecargo.country`: the rules country you picked (Brazil, United States or EU), so the choice stays the next time.",
-              "`__clerk_environment` and `__clerk_protect_*`: Clerk's sign-in settings and its bot protection."
-            ]
+            "table": {
+              "head": [
+                "Name",
+                "Purpose",
+                "Lasts"
+              ],
+              "rows": [
+                [
+                  "`securecargo.country`",
+                  "The rules you chose: BR, US or EU. Read only by this site's pages, never sent anywhere.",
+                  "Until you clear your browser's data"
+                ]
+              ]
+            }
           }
         ]
       },
       {
-        "id": "turnstile",
-        "heading": "Turnstile",
-        "body": [
-          "The contact form and the sign-up form are protected by Cloudflare Turnstile, which checks that a person, not a bot, is sending. It runs in a frame served by Cloudflare (challenges.cloudflare.com), sets no cookies on securecargo.app, and processes your IP address and browser signals as described in the [Turnstile privacy addendum](https://www.cloudflare.com/turnstile-privacy-policy/)."
-        ]
-      },
-      {
         "id": "control",
-        "heading": "How to control them",
+        "heading": "Your control",
         "body": [
-          "You can delete or block cookies in your browser's settings. If you block them, sign-in and the demo will not work; the rest of the site will. More about your data: [privacy policy](/privacy)."
+          "You can delete it at any time by clearing this site's data in your browser's settings. The site then starts again with Brazil's rules."
         ]
       }
     ]
@@ -323,7 +143,7 @@
         "body": [
           {
             "list": [
-              "**Perceive.** From a photo (read by the Claude vision model, then confirmed or corrected by the driver) or from the manual editor, we get the truck, each cargo unit (size, weight, position) and the restraints in place. The AI never invents weights: they come from the total you enter or from the invoice.",
+              "**Perceive.** From a photo (read by the Claude vision model, then confirmed or corrected by the driver) or from the manual editor, we get the truck, each cargo unit (size, weight, position) and the restraints in place. The AI never invents weights: they come from the total you enter or from the invoice. On this site, the sample photos were read once, in advance; the site no longer reads new photos.",
               "**Simulate.** The MuJoCo physics engine puts the truck bed through seven trip situations: emergency braking, a lane change, a sharp curve, a pothole, a speed bump, a long descent and long vibration. It records what slides, tips, rolls, hits the headboard or overloads a strap.",
               "**Plan.** If something fails, the planner tries the cheapest changes first (move units, add straps, an anti-slip mat, diagonals, edge protectors), keeps only the ones that are needed, and proves the fixed load in the same seven situations.",
               "**Check the rules.** Separately, the load is checked against the securing, weight and dimension rules of Brazil, the United States or the European Union. See [rule sources](/rules)."
@@ -516,7 +336,7 @@
         "id": "browser",
         "heading": "Live in your browser, certified on the server",
         "body": [
-          "The live lab runs the same MuJoCo model in your browser through WebAssembly. The server sends the exact model it simulates, and on the eight demo runs the browser and the server agree to the tenth of a millimetre and the newton. Browser results are labelled \"live, not certified\": certificates only ever use the server's result."
+          "The live lab runs the same MuJoCo model in your browser through WebAssembly. The model is the one the server simulated, stored as a file, and on the eight demo runs the browser and the server agreed to the tenth of a millimetre and the newton. Browser results are labelled \"live, not certified\"."
         ]
       },
       {
@@ -726,7 +546,7 @@
         "id": "note",
         "heading": "A note on accuracy",
         "body": [
-          "We check rules from the official texts and test each one with a passing and a failing case, but laws change and interpretations differ. SecureCargo is a decision-support tool, not legal advice. If you find a rule we got wrong, tell us through the [contact form](/contact) with the subject **Report a problem**."
+          "We check rules from the official texts and test each one with a passing and a failing case, but laws change and interpretations differ. SecureCargo is a decision-support tool, not legal advice. If you find a rule we got wrong, open an issue on [GitHub](https://github.com/levimbraga/secure-cargo/issues)."
         ]
       }
     ]

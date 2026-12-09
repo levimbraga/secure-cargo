@@ -8,16 +8,14 @@
     "home": "Página inicial do SecureCargo",
     "sections": "Seções",
     "howItWorks": "Como funciona",
-    "insurers": "Para seguradoras",
     "scenarios": "Cenários",
     "github": "GitHub",
-    "cta": "Testar a demo",
+    "cta": "Ver os exemplos",
     "openMenu": "Abrir menu",
     "closeMenu": "Fechar menu",
     "examples": "Exemplos",
-    "contact": "Contato",
-    "signIn": "Entrar",
-    "ctaLoading": "Abrindo a demo…"
+    "samples": "Exemplos de inspeção",
+    "methodology": "Como calculamos"
   },
   "LanguageSwitcher": {
     "label": "Idioma",
@@ -28,10 +26,10 @@
     "hero": {
       "title": "Amarração de carga testada com física.",
       "subtitle": "Simule a viagem antes de o caminhão sair: veja o que desliza, o que tomba e o que corrigir.",
-      "primary": "Testar a demo",
+      "primary": "Ver as inspeções de exemplo",
       "secondary": "Como funciona",
       "photoAlt": "Fotografia em preto e branco de carga presa por cintas em um caminhão.",
-      "note": "Uma foto de exemplo passa pela inspeção inteira. Sem cadastro."
+      "note": "O SecureCargo não está mais em desenvolvimento. Tudo aqui foi calculado com antecedência: sem login e sem envio de fotos."
     },
     "steps": {
       "label": "Como funciona",
@@ -80,32 +78,6 @@
       "caption": "Paletes com uma cinta cada, como foi carregado e corrigido. {event}.",
       "link": "Ver o replay"
     },
-    "explorer": {
-      "label": "O explorador",
-      "title": "Monte qualquer carga e teste.",
-      "body": "Comece por um exemplo ou escolha qualquer caminhão, carga e viagem, sem cadastro. Cada mudança roda de novo ao vivo no seu navegador, com o mesmo modelo físico que o servidor usa.",
-      "items": {
-        "units": {
-          "title": "Qualquer carga",
-          "body": "Adicione, duplique ou remova volumes de qualquer carga, defina o peso de cada um e arraste na carroceria. A carga por eixo acompanha."
-        },
-        "lashings": {
-          "title": "Cada amarração",
-          "body": "Escolha cada amarração: cinta, corrente ou corda, por cima ou em diagonal, e o ponto de amarração onde ela vai."
-        },
-        "trip": {
-          "title": "A viagem inteira",
-          "body": "Teste a carga nas 7 situações e contra as regras: onde falha, e por quê."
-        },
-        "safe": {
-          "title": "O mais seguro possível",
-          "body": "Um botão procura a menor mudança que aguenta todas as situações e cumpre as regras, e prova no servidor. O link da página guarda a carga, para compartilhar."
-        }
-      },
-      "alt": "O explorador: vista de cima de três pilhas de paletes plásticos amarradas com corda, com os volumes e amarrações que falham no teste da viagem inteira em vermelho, e a mesma carga no replay 3D de uma troca brusca de faixa.",
-      "caption": "Paletes plásticos amarrados com corda: a vista de cima marca em vermelho o que falha no teste da viagem inteira.",
-      "cta": "Abrir o explorador"
-    },
     "rules": {
       "label": "As regras",
       "title": "Brasil, Estados Unidos ou União Europeia.",
@@ -125,28 +97,6 @@
         }
       },
       "link": "Fontes das regras"
-    },
-    "companies": {
-      "label": "Para seguradoras e transportadoras",
-      "title": "Saiba onde está o risco da sua frota.",
-      "body": "Gestores veem todas as inspeções dos motoristas, quais cargas falharam e nunca foram corrigidas, e a prova de cada correção. Cada inspeção abre no mesmo resultado que o motorista vê.",
-      "items": {
-        "dashboard": {
-          "title": "Painel",
-          "body": "Os três estados no período, as falhas mais comuns, o histórico de cada motorista e a tendência semanal."
-        },
-        "alerts": {
-          "title": "Alertas",
-          "body": "Cargas que falharam ou estão fora das regras sem correção provada depois das horas que sua empresa define."
-        },
-        "certificate": {
-          "title": "Certificado com QR",
-          "body": "Um PDF para cada carga aprovada ou corrigida e provada, com um QR que qualquer pessoa lê para conferir a autenticidade."
-        }
-      },
-      "alt": "A visão geral do gestor: contagens dos três estados, corrigidas e provadas, falhas sem correção provada, um gráfico semanal e as falhas mais comuns.",
-      "caption": "A visão geral do gestor, com os dados da organização de demonstração.",
-      "cta": "Entrar como seguradora demo"
     },
     "scenarios": {
       "title": "Exemplos",
@@ -170,36 +120,6 @@
           "body": "Armários altos soltos, numa curva fechada."
         }
       }
-    }
-  },
-  "App": {
-    "label": "Servidor de simulação",
-    "note": "O fluxo do motorista chega nas próximas fases. Por enquanto, esta página verifica a conexão com o servidor de simulação.",
-    "states": {
-      "loading": {
-        "badge": "Verificando…",
-        "sentence": "Verificando o servidor de simulação."
-      },
-      "online": {
-        "badge": "No ar",
-        "sentence": "O servidor de simulação está no ar."
-      },
-      "offline": {
-        "badge": "Indisponível",
-        "sentence": "O servidor de simulação não está respondendo."
-      }
-    },
-    "rows": {
-      "status": "Status",
-      "version": "Versão da API",
-      "mujocoVersion": "Motor de física (MuJoCo)",
-      "endpoint": "Endereço"
-    },
-    "retry": "Tentar de novo",
-    "errors": {
-      "unreachable": "Não foi possível falar com o servidor. Confira sua conexão e tente de novo em instantes.",
-      "bad_status": "O servidor respondeu com um erro. Tente de novo em instantes.",
-      "bad_payload": "O servidor respondeu em um formato que esta página não entende."
     }
   },
   "Scenario": {
@@ -526,9 +446,9 @@
   "Lab": {
     "label": "Laboratório ao vivo",
     "metaTitle": "{title} · Laboratório ao vivo · SecureCargo",
-    "description": "Mude o evento, a velocidade, a pista e a amarração desta carga e veja o MuJoCo simular tudo de novo no seu navegador.",
+    "description": "Veja esta carga simulada pelo MuJoCo no seu navegador, como carregada e corrigida, com as forças em cada unidade.",
     "open": "Abrir o laboratório ao vivo",
-    "openHint": "Mude o evento, a velocidade e a amarração; a física roda no seu navegador.",
+    "openHint": "A física roda no seu navegador: acompanhe a carga quadro a quadro e empurre uma unidade para ver como ela reage.",
     "listLink": "Laboratório",
     "listLinkName": "{title}: laboratório ao vivo",
     "back": "Voltar ao replay",
@@ -572,7 +492,7 @@
     },
     "live": {
       "badge": "Ao vivo, não certificado",
-      "browser": "Simulado em {seconds} s no seu navegador pelo MuJoCo WebAssembly. Os certificados usam só o resultado do servidor.",
+      "browser": "Simulado em {seconds} s no seu navegador pelo MuJoCo WebAssembly.",
       "serverBadge": "Simulado no servidor",
       "server": {
         "no_wasm": "Este navegador não roda WebAssembly, então o servidor simulou esta rodada.",
@@ -664,8 +584,6 @@
     "product": "Produto",
     "howItWorks": "Como funciona",
     "examples": "Exemplos",
-    "explorer": "Explorador",
-    "insurers": "Para seguradoras",
     "resources": "Recursos",
     "methodology": "Como calculamos",
     "rules": "Fontes das regras",
@@ -674,10 +592,9 @@
     "privacy": "Privacidade",
     "terms": "Termos",
     "cookies": "Cookies",
-    "contact": "Contato",
-    "contactUs": "Fale conosco",
     "copyright": "© 2026 SecureCargo",
-    "disclaimer": "Ferramenta de apoio à decisão, não uma certificação de engenharia"
+    "disclaimer": "Ferramenta de apoio à decisão, não uma certificação de engenharia",
+    "samples": "Inspeções de exemplo"
   },
   "Explorer": {
     "label": "Explorador",
@@ -942,21 +859,17 @@
     "metaTitle": "Exemplos · Carga Segura",
     "description": "Catorze cargas, cada uma simulada como foi carregada e corrigida: um clipe do replay 3D de cada simulação, com o render bruto do MuJoCo como prova.",
     "title": "Catorze cargas, cada uma simulada como foi carregada e corrigida.",
-    "intro": "Cada exemplo abre no explorador, onde qualquer escolha pode ser mudada. A matriz no fim mostra qual exemplo cobre cada opção que o produto suporta.",
+    "intro": "Cada exemplo abre no laboratório ao vivo, onde o MuJoCo o roda de novo no seu navegador. A matriz no fim mostra qual exemplo cobre cada opção que o produto suportava.",
     "asLoaded": "Como carregada",
     "fixed": "Corrigida",
     "replay": "Replay",
     "lab": "Laboratório",
-    "explorer": "Explorador",
-    "explorerFixed": "Explorador, corrigida",
     "replayName": "{title}: replay",
     "labName": "{title}: laboratório ao vivo",
-    "explorerName": "{title}: abrir como carregada no explorador",
-    "explorerFixedName": "{title}: abrir corrigida no explorador",
     "clip": {
       "alt": "{title}, {variant}: clipe do replay 3D",
-      "open": "Abrir ao vivo no explorador",
-      "openName": "{title}, {variant}: abrir ao vivo no explorador",
+      "open": "Abrir no laboratório ao vivo",
+      "openName": "{title}, {variant}: abrir no laboratório ao vivo",
       "play": "Reproduzir o clipe",
       "pause": "Pausar o clipe",
       "raw": "Visão bruta do MuJoCo",
@@ -1003,296 +916,6 @@
         "EU": "União Europeia (Diretiva 2014/47/UE)"
       }
     }
-  },
-  "AppHome": {
-    "label": "App",
-    "title": "Confira a carga antes da viagem.",
-    "explorer": "Abrir o explorador",
-    "examples": "Todos os exemplos e a cobertura",
-    "listLabel": "Exemplos"
-  },
-  "AppNav": {
-    "inspections": "Inspeções",
-    "org": "Organização",
-    "admin": "Admin",
-    "examples": "Exemplos",
-    "explorer": "Explorador",
-    "lab": "Laboratório",
-    "signIn": "Entrar",
-    "menu": "Seções do app",
-    "demoBadge": "Demo",
-    "demoResets": "Os dados de demonstração são reiniciados todos os dias.",
-    "trucks": "Meus caminhões",
-    "alertsBadge": "{count, plural, one {# alerta} other {# alertas}}",
-    "demoExit": "Sair",
-    "overview": "Visão geral",
-    "alerts": "Alertas",
-    "members": "Membros",
-    "homeLabel": "Sua página inicial do SecureCargo",
-    "roleDriver": "Motorista",
-    "roleManager": "Gestor",
-    "roleAdmin": "Admin",
-    "platform": "Plataforma",
-    "context": "Conectado: {context}",
-    "switchToInsurer": "Ver como seguradora",
-    "switchToDriver": "Ver como motorista",
-    "switching": "Trocando…",
-    "demoMenu": "Opções da demo",
-    "switchFailed": "Não foi possível trocar. Tente de novo.",
-    "deleteAccount": "Excluir minha conta"
-  },
-  "Auth": {
-    "label": "Conta",
-    "title": "Inspecione a carga antes da viagem.",
-    "sentence": "Motoristas criam inspeções a partir de fotos; gestores de seguradoras e transportadoras veem todas as inspeções da organização.",
-    "demoLabel": "Só quer conhecer?",
-    "demoDriver": "Entrar como motorista demo",
-    "demoInsurer": "Entrar como seguradora demo",
-    "demoNote": "As duas abrem a organização de demonstração Demo Fleet, já com motoristas e inspeções. Sem cadastro.",
-    "entering": "Entrando…",
-    "errors": {
-      "rate_limited": "Muitas tentativas. Espere um minuto e tente de novo.",
-      "demo_unavailable": "As contas de demonstração não estão disponíveis agora.",
-      "failed": "Não foi possível entrar. Tente de novo."
-    },
-    "unavailable": "O login não está disponível agora. Os exemplos e o explorador funcionam sem conta.",
-    "signingIn": {
-      "driver": "Entrando como motorista demo…",
-      "insurer": "Entrando como seguradora demo…"
-    },
-    "signingInNote": "Abrindo a organização de demonstração Demo Fleet. Leva alguns segundos.",
-    "form": {
-      "tabs": "Entrar ou criar uma conta",
-      "signInTab": "Entrar",
-      "signUpTab": "Criar conta",
-      "email": "E-mail",
-      "password": "Senha",
-      "newPassword": "Nova senha",
-      "choosePassword": "Escolha uma senha",
-      "show": "Mostrar",
-      "hide": "Ocultar",
-      "code": "Código de 6 dígitos",
-      "passwordHint": "Pelo menos {min} caracteres. Senhas que apareceram em vazamentos de dados são recusadas.",
-      "signIn": "Entrar",
-      "signingIn": "Entrando…",
-      "forgot": "Esqueceu a senha?",
-      "resetTitle": "Redefinir a senha",
-      "resetSentence": "Enviamos um código de 6 dígitos por e-mail. Digite-o com a nova senha.",
-      "sendCode": "Enviar código por e-mail",
-      "sending": "Enviando…",
-      "codeSent": "Enviamos um código de 6 dígitos para {email}. Pode levar um minuto; veja também o spam.",
-      "savePassword": "Salvar senha e entrar",
-      "saving": "Salvando…",
-      "backToSignIn": "Voltar para entrar",
-      "createAccount": "Criar conta",
-      "creating": "Criando…",
-      "signInInstead": "Entrar com este e-mail",
-      "verifyTitle": "Confirme seu e-mail",
-      "verify": "Confirmar e continuar",
-      "verifying": "Confirmando…",
-      "resend": "Enviar novo código",
-      "inviteTitle": "Você foi convidado para uma organização",
-      "inviteSentence": "Escolha uma senha para a sua conta. O e-mail vem do convite.",
-      "acceptInvite": "Criar conta e entrar",
-      "inviteSigningIn": "Aceitando o convite e entrando…",
-      "inviteComplete": "Este convite já foi aceito. Entre com seu e-mail e senha.",
-      "errors": {
-        "wrong_password": "E-mail ou senha incorretos.",
-        "no_account": "Não há conta com este e-mail. Crie uma na outra aba.",
-        "account_exists": "Já existe uma conta com este e-mail.",
-        "weak_password": "Esta senha é fácil de adivinhar ou apareceu num vazamento de dados. Escolha outra.",
-        "short_password": "A senha precisa de pelo menos {min} caracteres.",
-        "invalid_email": "Digite um e-mail válido.",
-        "wrong_code": "Código incorreto. Confira o e-mail e tente de novo.",
-        "code_expired": "O código expirou. Peça um novo.",
-        "too_many": "Muitas tentativas. Espere alguns minutos e tente de novo.",
-        "invite_used": "Este convite não vale mais. Peça um novo ao seu gestor.",
-        "failed": "Algo deu errado. Tente de novo."
-      },
-      "consent": "Ao criar uma conta você concorda com os <terms>Termos</terms> e a <privacy>Política de privacidade</privacy>."
-    }
-  },
-  "Member": {
-    "label": "Inspeções",
-    "greeting": "Suas inspeções, das mais recentes para as mais antigas.",
-    "greetingEmpty": "Nenhuma inspeção ainda. Comece uma a partir de fotos da carga.",
-    "newInspection": "Nova inspeção",
-    "listLabel": "Minhas inspeções",
-    "loading": "Carregando inspeções…",
-    "allowance": "Análises de foto hoje: {used} de {quota}",
-    "allowanceShared": "Análises de foto hoje (compartilhadas pelas contas demo): {used} de {quota}",
-    "demoMode": "A análise de fotos está em modo demonstração: use as fotos de exemplo.",
-    "explorerHint": "Ou monte a carga à mão no explorador, sem custo.",
-    "listEmpty": "Nenhuma ainda.",
-    "trySample": "Veja um resultado com uma foto de exemplo"
-  },
-  "NewInspection": {
-    "label": "Nova inspeção",
-    "title": "Fotos, peso e caminhão: o fluxo de inspeção abre aqui em seguida.",
-    "sentence": "Até lá, monte a carga no explorador ou abra um exemplo; os dois simulam ao vivo.",
-    "explorer": "Abrir o explorador",
-    "examples": "Ver os exemplos"
-  },
-  "Inspection": {
-    "label": "Inspeção",
-    "back": "Todas as inspeções",
-    "untitled": "Inspeção sem título",
-    "notFound": "Esta inspeção não existe ou você não tem acesso a ela.",
-    "rows": {
-      "author": "Motorista",
-      "organization": "Organização",
-      "created": "Criada em",
-      "truck": "Caminhão",
-      "weight": "Peso da carga",
-      "status": "Situação",
-      "situations": "Situações aprovadas",
-      "plate": "Placa",
-      "notes": "Observações"
-    },
-    "asLoaded": "Como carregado",
-    "fixed": "Com a correção",
-    "fixLabel": "Correção",
-    "fixPasses": "A correção passa na simulação.",
-    "fixFails": "A correção ainda não passa.",
-    "changes": "Mudanças",
-    "openEditor": "Abrir no editor",
-    "openReplay": "Replay",
-    "openLab": "Laboratório ao vivo",
-    "status": {
-      "draft": "Rascunho",
-      "analyzed": "Analisada",
-      "confirmed": "Confirmada",
-      "simulated": "Simulada"
-    },
-    "verdict": {
-      "pass": "Passa",
-      "warning": "Atenção",
-      "fail": "Reprova",
-      "none": "Não simulada"
-    },
-    "fixedTo": "Correção simulada, sem foto nova",
-    "situations": "Aguenta {passed} de {total}",
-    "change": {
-      "straps": "{unit}: {from} → {to} cintas",
-      "restraint": "Amarração: {from} → {to}",
-      "units": "Volumes: {from} → {to}"
-    },
-    "weightKg": "{weight} kg",
-    "notSimulated": "Esta inspeção ainda não foi simulada.",
-    "photo": "Foto ({position})",
-    "weightSource": {
-      "measured": "digitado",
-      "invoice": "da nota fiscal",
-      "estimated": "estimado",
-      "illustrative": "peso ilustrativo da nota (não lido da foto)"
-    },
-    "reinspectionOf": "← A primeira inspeção (antes da correção)",
-    "reinspection": "Nova foto depois da correção: {verdict}"
-  },
-  "Org": {
-    "label": "Organização",
-    "title": "Todas as inspeções de {org}.",
-    "noOrg": "Sua conta não é gestora de uma organização.",
-    "typeInsurer": "Seguradora",
-    "typeCarrier": "Transportadora",
-    "inspectionsLabel": "Todas as inspeções",
-    "summary": "{total} inspeções · {failing} reprovam como carregadas · {fixed} corrigidas",
-    "columns": {
-      "date": "Data",
-      "driver": "Motorista",
-      "load": "Carga",
-      "truck": "Caminhão",
-      "weight": "Peso",
-      "asLoaded": "Como carregado",
-      "fixed": "Correção"
-    },
-    "filterAll": "Todas",
-    "filterFail": "Reprovam como carregadas",
-    "filterFixed": "Corrigidas",
-    "filterPass": "Passam",
-    "filterLabel": "Mostrar",
-    "driverFilter": "Motorista",
-    "allDrivers": "Todos os motoristas",
-    "membersLabel": "Membros",
-    "memberColumns": {
-      "name": "Nome",
-      "role": "Papel",
-      "inspections": "Inspeções",
-      "last": "Última inspeção"
-    },
-    "roles": {
-      "member": "Motorista",
-      "org_admin": "Gestor"
-    },
-    "inviteLabel": "Convidar",
-    "inviteEmail": "E-mail",
-    "inviteRole": "Papel",
-    "inviteSend": "Enviar convite",
-    "inviteSent": "Convite enviado para {email}.",
-    "inviteDemo": "Contas de demonstração não enviam convites.",
-    "pendingLabel": "Convites pendentes",
-    "none": "Nenhum.",
-    "loading": "Carregando a organização…",
-    "errors": {
-      "invalid_email": "Digite um e-mail válido.",
-      "failed": "Não foi possível enviar o convite."
-    }
-  },
-  "Admin": {
-    "label": "Plataforma",
-    "title": "Uso neste mês: {spend} de {cap}.",
-    "loading": "Carregando o uso…",
-    "forbidden": "Esta página é só para o administrador da plataforma.",
-    "capLabel": "Orçamento mensal",
-    "killSwitch": "Chave de desligamento",
-    "killOn": "Ligada: toda análise de foto responde em modo demonstração.",
-    "killOff": "Desligada: a análise de fotos roda dentro da cota e do orçamento.",
-    "turnOn": "Ligar",
-    "turnOff": "Desligar",
-    "settingsLabel": "Limites",
-    "cap": "Teto mensal (US$)",
-    "defaultQuota": "Análises por usuário por dia",
-    "demoQuota": "Cota demo por dia",
-    "save": "Salvar",
-    "saved": "Salvo.",
-    "totals": {
-      "users": "Usuários",
-      "organizations": "Organizações",
-      "inspections": "Inspeções",
-      "analysesMonth": "Análises cobradas no mês",
-      "cachedMonth": "Análises em cache no mês",
-      "analysesToday": "Análises cobradas hoje"
-    },
-    "dailyLabel": "Custo por dia",
-    "noUsage": "Nenhum uso registrado neste mês.",
-    "usersLabel": "Usuários",
-    "userColumns": {
-      "user": "Usuário",
-      "orgs": "Organizações",
-      "inspections": "Inspeções",
-      "today": "Hoje",
-      "month": "Mês",
-      "cost": "Custo",
-      "quota": "Cota diária",
-      "status": "Acesso"
-    },
-    "orgsLabel": "Organizações",
-    "orgColumns": {
-      "name": "Nome",
-      "type": "Tipo",
-      "members": "Membros",
-      "inspections": "Inspeções",
-      "cost": "Custo no mês",
-      "quota": "Cota diária"
-    },
-    "default": "padrão",
-    "block": "Bloquear",
-    "unblock": "Desbloquear",
-    "blocked": "Bloqueado",
-    "active": "Ativo",
-    "demo": "demo",
-    "on": "Ligada",
-    "off": "Desligada"
   },
   "Flow": {
     "steps": {
@@ -2318,7 +1941,8 @@
       "advice": "Conselho: não muda a física, protege as cintas e a carga.",
       "finding": "Procurando a menor correção e testando nas 7 situações…",
       "find": "Encontrar a correção",
-      "holdsOnly": "Com essas mudanças a carga chega inteira, mas ainda fica fora de uma regra: veja o checklist da versão corrigida."
+      "holdsOnly": "Com essas mudanças a carga chega inteira, mas ainda fica fora de uma regra: veja o checklist da versão corrigida.",
+      "noStored": "Nenhuma correção foi calculada com antecedência para esta carga com estas regras."
     },
     "sim": {
       "open": "Abrir a simulação",
@@ -2506,434 +2130,18 @@
       "dangerousMeaning": "Risco de perder a carga: perigo direto no trânsito. O caminhão fica retido até corrigir."
     }
   },
-  "Manager": {
-    "label": "Organização",
-    "tabs": {
-      "overview": "Visão geral",
-      "alerts": "Alertas",
-      "inspections": "Inspeções",
-      "team": "Equipe e políticas",
-      "nav": "Seções da organização"
-    },
-    "loading": "Carregando…",
-    "overview": {
-      "title": "Onde está o risco em {org}.",
-      "headline": "{open, plural, =0 {No período, nenhuma carga está esperando correção.} one {No período, # carga reprovou e não tem correção comprovada.} other {No período, # cargas reprovaram e não têm correção comprovada.}}",
-      "headlineAlerts": "{count, plural, =0 {Nenhum alerta aberto.} one {# alerta no total: uma carga sem correção comprovada depois de {hours} horas, de qualquer data.} other {# alertas no total: cargas sem correção comprovada depois de {hours} horas, de qualquer data.}}",
-      "period": "Período",
-      "days": "{days, plural, one {# dia} other {Últimos # dias}}",
-      "tiles": {
-        "inspections": "Inspeções",
-        "approved": "Aprovadas",
-        "holds_noncompliant": "Aguenta, fora das regras",
-        "fails": "Não chega inteira",
-        "proven": "Corrigidas e comprovadas",
-        "noFix": "Reprovadas, sem correção comprovada",
-        "alerts": "Alertas"
-      },
-      "ofSimulated": "{share} das cargas simuladas",
-      "provenOf": "{proven} de {total} que precisavam de correção",
-      "noneNeeded": "Nenhuma carga precisou de correção",
-      "pending": "{count, plural, one {# ainda não simulada} other {# ainda não simuladas}}",
-      "reinspections": "{count, plural, one {# reinspeção} other {# reinspeções}}",
-      "trend": "Tendência semanal",
-      "trendSentence": "Primeiras inspeções de cada semana, por resultado (segunda a domingo, horário de Brasília).",
-      "week": "Semana de {date}",
-      "failures": "Falhas mais comuns",
-      "failuresSentence": "Parcela das cargas que precisavam de correção.",
-      "noFailures": "Nenhuma falha no período.",
-      "physics": "Física",
-      "rule": "Norma",
-      "drivers": "Por motorista",
-      "driverColumns": {
-        "driver": "Motorista",
-        "inspections": "Inspeções",
-        "failureRate": "Taxa de reprovação",
-        "proven": "Correções comprovadas",
-        "open": "Sem correção comprovada",
-        "empty": "Nenhum motorista fez inspeção neste período."
-      },
-      "definitions": "Como contamos: cada carga conta uma vez, como foi carregada; a reinspeção é a prova da correção. Corrigida e comprovada quer dizer que uma nova foto da carga corrigida foi aprovada.",
-      "seeAlerts": "Ver os alertas",
-      "seeInspections": "Ver na tabela"
-    },
-    "alerts": {
-      "title": "Cargas esperando correção.",
-      "sentence": "Reprovadas ou fora das regras, sem correção comprovada depois de {hours, plural, one {# hora} other {# horas}}. Uma nova foto aprovada da carga corrigida fecha o alerta.",
-      "none": "Nenhum alerta: toda carga reprovada tem correção comprovada, ou é mais recente que {hours, plural, one {# hora} other {# horas}}.",
-      "open": "{hours, plural, one {Aberto há # hora} other {Aberto há # horas}}",
-      "openDays": "{days, plural, one {Aberto há # dia} other {Aberto há # dias}}",
-      "fixSimulated": "Correção simulada, sem foto nova ainda",
-      "noFixYet": "Nenhuma correção aplicada",
-      "changeN": "Mude o tempo do alerta em Equipe e políticas.",
-      "badge": "{count, plural, one {# alerta} other {# alertas}}"
-    },
-    "table": {
-      "title": "Todas as inspeções.",
-      "search": "Buscar carga, motorista ou id",
-      "from": "De",
-      "to": "Até",
-      "driver": "Motorista",
-      "state": "Resultado",
-      "truck": "Caminhão",
-      "cargo": "Carga",
-      "failure": "Tipo de falha",
-      "any": "Todos",
-      "clear": "Limpar filtros",
-      "export": "Exportar CSV",
-      "exporting": "Exportando…",
-      "results": "{total, plural, =0 {Nenhuma inspeção encontrada} one {# inspeção} other {# inspeções}}",
-      "page": "Página {page} de {pages}",
-      "prev": "Anterior",
-      "next": "Próxima",
-      "states": {
-        "approved": "Aprovada",
-        "holds_noncompliant": "Aguenta, fora das regras",
-        "fails": "Não chega inteira",
-        "proven": "Corrigida e comprovada",
-        "open": "Precisa de correção",
-        "pending": "Não simulada"
-      },
-      "reinspection": "Reinspeção",
-      "columns": {
-        "date": "Data",
-        "driver": "Motorista",
-        "load": "Carga",
-        "truck": "Caminhão",
-        "cargo": "Tipo de carga",
-        "weight": "Peso",
-        "result": "Resultado",
-        "failures": "Falhas"
-      },
-      "filtersLabel": "Filtros",
-      "empty": "Nenhuma inspeção ainda. Convide seus motoristas em Equipe e políticas; as inspeções deles aparecem aqui.",
-      "emptyFiltered": "Nenhuma inspeção com esses filtros."
-    },
-    "team": {
-      "policies": "Políticas",
-      "policiesSentence": "Regras que as inspeções dos seus motoristas seguem. O servidor as aplica, não só a tela.",
-      "twoPhotos": "Exigir 2 fotos",
-      "twoPhotosHint": "Uma carga não é confirmada com menos de 2 fotos (as fotos de exemplo não contam).",
-      "compliance": "Sem certificado quando fora das regras",
-      "complianceHint": "Ligado: uma carga que aguenta mas descumpre uma regra não recebe certificado. Desligado: recebe um que diz que está fora das regras.",
-      "alertHours": "Alertar depois de (horas)",
-      "alertHoursHint": "Uma carga reprovada sem correção comprovada depois dessas horas vira alerta.",
-      "save": "Salvar políticas",
-      "saved": "Políticas salvas.",
-      "failed": "Não foi possível salvar. Tente de novo.",
-      "demo": "Contas de demonstração não mudam as políticas."
-    },
-    "create": {
-      "title": "Crie sua organização.",
-      "sentence": "Uma seguradora ou uma transportadora: você vira o gestor, convida seus motoristas por e-mail e vê todas as inspeções deles.",
-      "name": "Nome da organização",
-      "type": "Tipo",
-      "insurer": "Seguradora",
-      "carrier": "Transportadora",
-      "submit": "Criar organização",
-      "creating": "Criando…",
-      "demo": "Contas de demonstração já fazem parte da organização de demonstração.",
-      "member": "Sua conta é membro de {org}. Só os gestores veem esta página.",
-      "errors": {
-        "invalid_name": "Digite o nome da organização.",
-        "failed": "Não foi possível criar. Tente de novo."
-      }
-    },
-    "failures": {
-      "unit_slid": "Desliza na carroceria",
-      "unit_hit_headboard": "Bate na cabine",
-      "headboard_overloaded": "Parede frontal sobrecarregada",
-      "unit_left_bed": "Cai do caminhão",
-      "unit_tilted": "Tomba",
-      "unit_rolled": "Rola",
-      "lashing_broke": "Uma cinta arrebenta",
-      "lashing_overloaded": "Cinta acima da capacidade",
-      "devices_allowed": "Corda usada na amarração",
-      "safety_factor": "Cintas fracas demais",
-      "four_terminals": "Menos de 4 pontos de amarração",
-      "anchoring": "Presa no assoalho de madeira",
-      "diagonals_for_gaps": "Espaço para deslizar, sem diagonais",
-      "above_headboard": "Acima da guarda frontal",
-      "axle": "Eixo acima do limite",
-      "payload": "Acima da carga útil",
-      "gross": "Acima do peso bruto",
-      "height": "Alta demais",
-      "width": "Larga demais",
-      "overhang": "Passa da borda",
-      "aggregate_wll": "Amarrações abaixo de metade do peso",
-      "min_tiedowns": "Poucas amarrações",
-      "front_end_structure": "Cabeceira baixa ou fraca",
-      "van_contained": "Espaço para se mover no baú",
-      "rolling_articles": "Pode rolar, sem calços",
-      "metal_coils": "Bobina sem berço e correntes",
-      "machinery": "Máquina com menos de 4 amarrações",
-      "anchor_points": "Presa no assoalho de madeira",
-      "us_axle": "Eixo acima do limite federal",
-      "us_gross": "Acima de 80.000 lb",
-      "bridge": "Acima da fórmula das pontes",
-      "eu_forward": "Solta para a frente (UE)",
-      "eu_sideways": "Solta para os lados (UE)",
-      "eu_rearward": "Solta para trás (UE)",
-      "eu_tipping": "Pode tombar (UE)",
-      "eu_body_strength": "Confia em lona código L",
-      "eu_headboard_height": "Acima da parede frontal (UE)",
-      "eu_devices": "Amarração sem certificação (UE)",
-      "eu_lashing_points": "Pontos de amarração fracos",
-      "eu_axle": "Eixo acima do limite europeu",
-      "eu_gross": "Acima do peso bruto europeu",
-      "eu_driving_share": "Pouco peso no eixo de tração",
-      "eu_height": "Acima de 4,00 m",
-      "eu_width": "Mais de 2,55 m de largura",
-      "eu_length": "Acima do comprimento europeu",
-      "diagonals_open_body": "Carroceria aberta sem diagonais",
-      "headboard_strength": "Cabeceira fraca",
-      "wll_criterion": "Amarração além do WLL"
-    }
-  },
-  "Audit": {
-    "title": "Histórico",
-    "sentence": "O que a IA leu, o que o motorista mudou, e quem fez o quê, quando.",
-    "reading": "Leitura da IA e a carga confirmada",
-    "readingModel": "Lido por {model}",
-    "readingSample": "Foto de exemplo: a leitura foi registrada uma vez",
-    "columns": {
-      "field": "O quê",
-      "ai": "Leitura da IA",
-      "driver": "Confirmado pelo motorista"
-    },
-    "fields": {
-      "truck_size": "Caminhão",
-      "truck_body": "Carroceria",
-      "units": "Volumes",
-      "cargo": "Carga",
-      "straps": "Amarrações",
-      "restraint": "Amarração",
-      "weight": "Peso"
-    },
-    "changed": "Mudou",
-    "notRead": "Nunca lido de uma foto",
-    "weightBy": "{kg} kg, {source}",
-    "edits": "Correções do motorista na leitura",
-    "noEdits": "Confirmado como lido, sem mudanças.",
-    "noReading": "Sem leitura da IA: a carga foi informada à mão.",
-    "edit": {
-      "unit_added": "Adicionou {unit} ({cargo})",
-      "unit_removed": "Removeu {unit} ({cargo})",
-      "unit_cargo": "{unit}: {from} → {to}",
-      "unit_moved": "Moveu {unit} {distance} m",
-      "unit_resized": "Mudou o tamanho de {unit}",
-      "unit_stacking": "Mudou onde {unit} está apoiado",
-      "unit_straps": "{unit}: {from} → {to} cintas",
-      "truck": "Caminhão, {field}: {from} → {to}",
-      "restraint": "Amarração: {from} → {to}"
-    },
-    "events": {
-      "created": "Inspeção criada",
-      "photo_added": "Foto adicionada ({position})",
-      "photo_removed": "Foto removida",
-      "analyzed": "Fotos lidas pela IA",
-      "invoice_read": "Peso lido da nota fiscal",
-      "load_confirmed": "Carga confirmada",
-      "simulated": "Simulada: segura em {passed} de {total} situações",
-      "fix_simulated": "Correção encontrada e simulada ({changes, plural, one {# mudança} other {# mudanças}})",
-      "reinspected": "Foto nova tirada depois da correção",
-      "shared": "Link público compartilhado",
-      "unshared": "Link público desligado",
-      "certificate_issued": "Certificado {id} emitido",
-      "country_changed": "Regras trocadas para {country, select, US {os Estados Unidos} other {o Brasil}}",
-      "author_deleted": "O autor excluiu a conta; a inspeção fica com a empresa, sem nome nem email dele"
-    },
-    "weightSource": {
-      "measured": "digitado",
-      "invoice": "da nota fiscal",
-      "estimated": "estimado"
-    },
-    "system": "Sistema",
-    "changesCount": "{count, plural, one {# mudança em relação à carga anterior} other {# mudanças em relação à carga anterior}}"
-  },
-  "Certificate": {
-    "label": "Certificado de carga",
-    "get": "Emitir o certificado",
-    "open": "Abrir o certificado",
-    "issuing": "Emitindo…",
-    "notYet": {
-      "not_simulated": "O certificado sai depois que a carga for simulada.",
-      "fails_no_proven_fix": "Ainda sem certificado: a carga não chega inteira. Corrija e comprove com uma foto nova.",
-      "out_of_compliance": "Sem certificado: a carga está fora das regras, e sua organização não emite certificado nesse caso."
-    },
-    "states": {
-      "approved": "Aprovada: chega inteira e cumpre as normas",
-      "fixed_and_proven": "Corrigida e comprovada: uma foto nova da carga corrigida passa",
-      "holds_noncompliant": "Aguenta, mas fora das regras"
-    },
-    "title": "Certificado de carga {id}",
-    "issued": "Emitido em {date}",
-    "inspected": "Inspecionada em {date}",
-    "proven": "Correção comprovada em {date}",
-    "organization": "Organização",
-    "truck": "Caminhão",
-    "cargo": "Carga",
-    "cargoLine": "{weight} kg · {units, plural, one {# volume} other {# volumes}} · {source}",
-    "results": "Situações",
-    "resultsLine": "Segura em {passed} de {total}",
-    "checks": "Verificações",
-    "axles": "Carga por eixo",
-    "axleLine": "{group}: {load} t de {limit} t",
-    "hash": "Hash do conteúdo (SHA-256)",
-    "verify": "Verifique em",
-    "scan": "Escaneie para verificar",
-    "pdf": "Baixar PDF",
-    "pdfMaking": "Gerando o PDF…",
-    "revoked": "Este certificado foi substituído: a carga foi confirmada de novo.",
-    "notAuthentic": "Este registro não confere mais com o hash.",
-    "notFound": "Este certificado não existe ou você não pode vê-lo.",
-    "situation": {
-      "pass": "segura",
-      "warning": "segura, com aviso",
-      "fail": "falha"
-    },
-    "check": {
-      "pass": "passa",
-      "fail": "falha",
-      "to_confirm": "a confirmar",
-      "not_applicable": "não se aplica"
-    },
-    "photo": "Foto",
-    "fileName": "securecargo-certificado-{id}.pdf",
-    "back": "Voltar para a inspeção",
-    "checkNames": {
-      "devices_allowed": "Dispositivos permitidos (sem corda)",
-      "safety_factor": "Resistência da amarração, 2× o peso",
-      "four_terminals": "4 pontos de amarração por volume",
-      "anchoring": "Ancorado no chassi metálico",
-      "diagonals_for_gaps": "Diagonais onde a carga pode deslizar",
-      "above_headboard": "Nada acima da guarda frontal pode deslizar",
-      "axle": "Carga por eixo",
-      "payload": "Carga útil",
-      "gross": "Peso bruto total",
-      "height": "Altura, 4,40 m",
-      "width": "Largura, 2,60 m",
-      "overhang": "Carga dentro do assoalho",
-      "headboard_height": "Altura da guarda frontal",
-      "diagonals_open_body": "Diagonais em carroceria aberta",
-      "headboard_strength": "Resistência da cabeceira",
-      "wll_criterion": "Amarrações dentro do WLL"
-    },
-    "issuedLabel": "Emitido em",
-    "inspectedLabel": "Inspecionada em",
-    "provenLabel": "Correção comprovada em",
-    "disclaimerText": "A SecureCargo é uma ferramenta de apoio à decisão, não uma certificação de engenharia. Este registro diz o que a simulação física e as verificações das normas encontraram para a carga como foi fotografada e confirmada pelo motorista."
-  },
-  "Verify": {
-    "label": "Verificação de certificado",
-    "checking": "Verificando…",
-    "valid": "Certificado autêntico.",
-    "validSentence": "A SecureCargo emitiu este certificado, e o registro não mudou desde então.",
-    "revoked": "Certificado substituído.",
-    "revokedSentence": "Este certificado é autêntico, mas foi substituído: a carga foi confirmada de novo depois da emissão.",
-    "invalid": "Este registro não confere com o hash.",
-    "invalidSentence": "Não confie nele. Peça um novo certificado à transportadora.",
-    "notFound": "Nenhum certificado com este número.",
-    "notFoundSentence": "Confira o número no papel: SC- e dois grupos de quatro caracteres.",
-    "id": "Certificado",
-    "issued": "Emitido em",
-    "inspected": "Inspecionada em",
-    "result": "Resultado",
-    "situations": "Situações",
-    "situationsLine": "Segura em {passed} de {total}",
-    "checksFailed": "{count, plural, =0 {Todas as normas passam} one {# norma falha} other {# normas falham}}",
-    "issuer": "Organização",
-    "truck": "Caminhão",
-    "hash": "Hash do conteúdo (SHA-256)",
-    "hashHint": "Deve ser igual ao hash impresso no certificado.",
-    "minimal": "Esta página pública mostra só se o certificado é autêntico e um resumo curto. O registro completo fica com a organização que o emitiu.",
-    "disclaimerText": "A SecureCargo é uma ferramenta de apoio à decisão, não uma certificação de engenharia. Este registro diz o que a simulação física e as verificações das normas encontraram para a carga como foi fotografada e confirmada pelo motorista."
-  },
-  "OrgChoice": {
-    "label": "Boas-vindas",
-    "title": "Como você vai usar o SecureCargo?",
-    "sentence": "As inspeções pertencem a uma empresa. Entre na sua, ou crie-a.",
-    "invited": "Fui convidado pela minha empresa",
-    "invitedNote": "Seu gestor enviou um convite para o seu e-mail.",
-    "create": "Criar minha empresa",
-    "createNote": "Uma seguradora ou uma transportadora. Você vira o gestor e convida seus motoristas.",
-    "back": "Voltar",
-    "invitedTitle": "Seus convites",
-    "pending": "Convites para {email}:",
-    "accept": "Entrar em {org}",
-    "joining": "Entrando…",
-    "none": "Ainda não há convite para {email}. Peça ao seu gestor para convidar este e-mail e abra o link do e-mail de convite, ou volte aqui.",
-    "check": "Verificar de novo",
-    "failed": "Não foi possível entrar. Tente de novo.",
-    "admin": "Admin da plataforma: abrir a página de admin"
-  },
   "Legal": {
     "updated": "Última atualização: {date}",
     "notReviewed": "Preparado para um projeto de hackathon; não revisado por advogado.",
     "onThisPage": "Nesta página"
   },
-  "Contact": {
-    "label": "Contato",
-    "title": "Fale conosco.",
-    "description": "Escreva para a equipe do SecureCargo: dúvidas, seguradoras e transportadoras, parcerias, imprensa, pedidos sobre privacidade ou um problema para relatar.",
-    "intro": "Dúvidas, parcerias, imprensa ou um pedido sobre privacidade: escreva aqui e respondemos por email.",
-    "name": "Nome",
-    "email": "Email",
-    "emailHint": "Respondemos neste endereço.",
-    "subject": "Assunto",
-    "subjectPlaceholder": "Escolha um assunto",
-    "subjects": {
-      "general": "Dúvida geral",
-      "insurers": "Seguradoras e transportadoras",
-      "partnership": "Parceria",
-      "press": "Imprensa",
-      "privacy": "Privacidade ou pedido sobre dados",
-      "problem": "Relatar um problema"
-    },
-    "message": "Mensagem",
-    "messageCount": "{count} de {max} caracteres",
-    "honeypot": "Deixe este campo vazio",
-    "send": "Enviar",
-    "sending": "Enviando…",
-    "verifying": "Verificando que você não é um robô…",
-    "privacyNote": "Usamos o que você envia só para responder você. <link>Política de privacidade</link>.",
-    "success": {
-      "title": "Mensagem enviada.",
-      "body": "Obrigado, {name}. Vamos responder para {email}.",
-      "again": "Enviar outra mensagem"
-    },
-    "errors": {
-      "invalid_name": "Informe seu nome, com até 100 caracteres.",
-      "invalid_email": "Informe um email válido, para podermos responder.",
-      "invalid_subject": "Escolha um assunto.",
-      "invalid_message": "Escreva uma mensagem de 10 a 2.000 caracteres.",
-      "html_not_allowed": "Escreva a mensagem em texto simples, sem HTML nem links entre sinais de menor e maior.",
-      "turnstile_failed": "Não conseguimos confirmar que você não é um robô. Espere a verificação terminar e envie de novo.",
-      "turnstile_unavailable": "A verificação antispam não carregou. Desative um bloqueador para challenges.cloudflare.com ou tente outro navegador.",
-      "rate_limited": "Muitas mensagens de uma vez. Espere um minuto e tente de novo.",
-      "contact_hourly_limit": "Você pode enviar até 5 mensagens por hora. Tente de novo mais tarde.",
-      "send_failed": "Não foi possível enviar sua mensagem. Tente de novo em alguns minutos.",
-      "contact_unavailable": "O formulário de contato não está disponível agora. Tente de novo mais tarde.",
-      "network": "Não conseguimos falar com o servidor. Confira sua conexão e tente de novo.",
-      "unknown": "Algo deu errado. Tente de novo."
-    }
-  },
-  "Account": {
-    "delete": {
-      "title": "Excluir sua conta?",
-      "personal": "As inspeções que você fez fora de uma empresa são apagadas, com as fotos e as fotos de notas fiscais.",
-      "org": "As inspeções que você fez para uma empresa ficam com ela, nos registros dela, sem seu nome nem email.",
-      "orgNamed": "As inspeções que você fez para {org} ficam com ela, nos registros dela, sem seu nome nem email.",
-      "final": "Seu login, seus caminhões salvos e seu vínculo com a empresa são apagados. Não dá para desfazer.",
-      "word": "EXCLUIR",
-      "typeToConfirm": "Digite <word></word> para confirmar",
-      "cancel": "Cancelar",
-      "confirm": "Excluir minha conta",
-      "deleting": "Excluindo…",
-      "error": "Não foi possível excluir a conta. Nada foi perdido; tente de novo em um minuto.",
-      "errorRetry": "Seus dados foram apagados, mas encerrar a conta falhou. Tente de novo.",
-      "doneTitle": "Sua conta foi excluída.",
-      "doneBody": "Saindo…"
-    }
+  "Samples": {
+    "metaTitle": "Inspeções de exemplo · SecureCargo",
+    "label": "Inspeções de exemplo",
+    "title": "Inspeções prontas, a partir de fotos reais",
+    "intro": "Seis fotografias reais de cargas, cada uma já lida, simulada nas sete situações e, quando precisou, com a menor correção que passa. Escolha uma para ver o resultado. Tudo nesta página foi calculado com antecedência.",
+    "computed": "Este resultado foi calculado com antecedência e é lido de um arquivo: nada foi enviado nem simulado agora.",
+    "back": "Todos os exemplos",
+    "failed": "Não foi possível carregar este exemplo."
   }
 }

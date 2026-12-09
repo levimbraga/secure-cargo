@@ -26,20 +26,26 @@ manager in a dashboard.
 
 Built for [Hack Brasil 2026](https://hackbrasil.com), Logistics & Automation track.
 
-**Live:** <https://securecargo.app> · API health: <https://api.securecargo.app/health>
+## Status
+
+**SecureCargo is no longer developed.** Since December 2026, <https://securecargo.app> is a static
+showcase: the sample inspections, the examples gallery, the replays and the live lab, all computed in
+advance and read from files in `frontend/public/demo/`. The site has no sign-in, no photo or invoice
+analysis, no contact form and no API: those pages were removed (their addresses lead to the gallery), and
+the API, its database and its photo storage were shut down and deleted.
+
+The code below still describes the whole system as it was built (the backend, the Worker and the
+inspection flow are in this repository), but only the frontend is deployed.
 
 ## Try it
 
-No account and nothing to install:
+Nothing to install, nothing to sign up for:
 
-- **Demo** — "Try the demo" on the landing page signs you in as a demo driver in one click and opens a new
-  inspection; on the sign-in page (<https://securecargo.app/app/sign-in>), "Enter as demo driver" and "Enter
-  as demo insurer" do the same for either role. Both open the seeded organization "Demo Fleet", with drivers
-  and inspections already in it. What you create there is deleted after 24 hours.
-- **Sample photos** — "New inspection" → "Try with a sample photo" runs six real photographs of loads end
-  to end, from recorded analyses, even signed out.
-- **Explorer** — <https://securecargo.app/app/explorer>: build any load and test it live in the browser.
-- **Examples** — <https://securecargo.app/app/examples>: fourteen loads, each as loaded and fixed.
+- **Sample inspections** (<https://securecargo.app/app/new>): six real photographs of loads, each read by
+  Claude vision once, in advance, simulated in the seven situations and fixed; switch between Brazil's,
+  the US's and the EU's rules.
+- **Examples** (<https://securecargo.app/app/examples>): fourteen loads as loaded and fixed, each with a
+  replay, the live lab (MuJoCo WebAssembly in your browser) and MuJoCo's raw render.
 
 The site is in English and Brazilian Portuguese (`/pt-BR`).
 
@@ -337,10 +343,7 @@ pnpm dev
 
 Open <http://localhost:3000> (English) or <http://localhost:3000/pt-BR> (Brazilian Portuguese).
 
-The API base URL comes from `NEXT_PUBLIC_API_URL` and defaults to `http://localhost:8000` (the physics
-service: replays, lab, explorer). Sign-in, inspections and dashboards need the Worker; without the Clerk
-keys (`frontend/.env.example`) the site runs with sign-in off. Copy `frontend/.env.example` to
-`frontend/.env.local` to change them.
+The site needs no backend: everything it shows comes from `frontend/public/demo/`.
 
 ### Checks
 
@@ -384,9 +387,9 @@ The image is pinned to linux/amd64, the platform Cloudflare Containers run.
 ## Deployment
 
 - **Frontend** — Vercel builds the `frontend/` directory on every push to `main` and serves it at
-  `securecargo.app`. The API base URL is the `NEXT_PUBLIC_API_URL` environment variable of the Vercel project;
-  a production build without the Clerk keys fails on purpose.
-- **API and physics** — the Worker in `backend/worker/` serves `api.securecargo.app` and starts the physics
+  `securecargo.app`. It is the only part deployed since December 2026, and it needs no environment
+  variables.
+- **API and physics** (shut down in December 2026, kept here as it was) — the Worker in `backend/worker/` serves `api.securecargo.app` and starts the physics
   containers on [Cloudflare Containers](https://developers.cloudflare.com/containers/) on demand. Only the
   Worker can reach them. A container stops after a few idle minutes, so the first call after a pause takes
   a few seconds longer; the landing page sends a background request to `/health` to start one early. An

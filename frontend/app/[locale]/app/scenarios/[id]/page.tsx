@@ -37,7 +37,7 @@ export default function ScenarioPage({ params }: PageProps<"/[locale]/app/scenar
 
   return (
     <>
-      <SiteNav variant="minimal" />
+      <SiteNav />
       <main className="col flex-1 pt-14 pb-24 md:pt-20">
         <ScenarioReplay id={summary.id} event={summary.event} runs={summary.runs} />
 

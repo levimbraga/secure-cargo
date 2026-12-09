@@ -2,7 +2,6 @@ import { describe, expect, it } from "vitest";
 
 import { fromSearch, toQuery } from "./explorer/config";
 import { type AxleGroup, axleLoads, type Footprint } from "./explorer/draft";
-import { geoCountry } from "./geo";
 import { activeBattery, type Battery, hasRules } from "./inspection/types";
 import { verdictOf } from "./inspection/verdict";
 import { feetInches, kgToLb, mph, units } from "./units";
@@ -87,14 +86,6 @@ describe("EU mode", () => {
     expect(config).toMatchObject({ country: "EU", body_code: "XL", size: "eu_semi_136" });
     expect(toQuery(config)).toContain("&country=EU&code=XL");
     expect(fromSearch("code=XXL").body_code).toBeNull();
-  });
-
-  it("starts visitors from the 27 member states in EU mode", () => {
-    expect(geoCountry("DE")).toBe("EU");
-    expect(geoCountry("PT")).toBe("EU");
-    expect(geoCountry("GB")).toBe("BR");
-    expect(geoCountry("US")).toBe("US");
-    expect(geoCountry("BR")).toBe("BR");
   });
 
   it("names the worst roadside class first", () => {

@@ -1,10 +1,24 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
 
-import { assertAuthConfigured } from "./lib/auth-env.mjs";
-
-// Production never runs with sign-in silently off (CI and local builds may).
-assertAuthConfigured(process.env);
+/**
+ * The site is a static showcase since December 2026: no sign-in, no photo analysis, no API. The
+ * pages that needed an account, the API or storage are gone; their addresses lead to the gallery
+ * (or the home page), so old links and the certificates' QR codes still land somewhere.
+ */
+const REMOVED_APP_PAGES = [
+  "/app",
+  "/app/sign-in/:path*",
+  "/app/sign-up/:path*",
+  "/app/admin/:path*",
+  "/app/org/:path*",
+  "/app/trucks",
+  "/app/inspection",
+  "/app/share",
+  "/app/certificate",
+  "/app/explorer",
+];
+const REMOVED_SITE_PAGES = ["/contact", "/verify/:path*", "/verify"];
 
 const nextConfig: NextConfig = {
   cacheComponents: true,
@@ -12,6 +26,21 @@ const nextConfig: NextConfig = {
     // A build restored from Vercel's cache once shipped new HTML with the previous stylesheet.
     // Builds here take seconds, so always start cold.
     turbopackFileSystemCacheForBuild: false,
+  },
+  async redirects() {
+    const both = (path: string) => [path, `/pt-BR${path}`];
+    return [
+      ...REMOVED_APP_PAGES.flatMap(both).map((source) => ({
+        source,
+        destination: source.startsWith("/pt-BR") ? "/pt-BR/app/examples" : "/app/examples",
+        permanent: false,
+      })),
+      ...REMOVED_SITE_PAGES.flatMap(both).map((source) => ({
+        source,
+        destination: source.startsWith("/pt-BR") ? "/pt-BR" : "/",
+        permanent: false,
+      })),
+    ];
   },
   async headers() {
     return [

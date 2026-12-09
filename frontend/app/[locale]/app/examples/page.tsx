@@ -11,7 +11,7 @@ import { VerdictBadge } from "@/components/ui/verdict-badge";
 import { routing } from "@/i18n/routing";
 import { DEMO_IDS, VARIANTS } from "@/lib/demo";
 import { demoSummary } from "@/lib/demo-summaries";
-import { COVERAGE, coverageTotals, explorerQueries } from "@/lib/gallery";
+import { COVERAGE, coverageTotals } from "@/lib/gallery";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/app/examples">): Promise<Metadata> {
   const { locale } = await params;
@@ -25,7 +25,7 @@ const EXPLORER_DIMENSIONS = ["body", "size", "cargo", "position", "restraint", "
 
 /**
  * The gallery: every example as loaded and fixed, each as a short clip of the realistic replay
- * (a link into the explorer) with its verdict, one-sentence story and a link to MuJoCo's raw
+ * (a link into the live lab) with its verdict, one-sentence story and a link to MuJoCo's raw
  * render as proof; then the ways into it and the coverage matrix of `docs/coverage.md`.
  */
 export default function ExamplesPage({ params }: PageProps<"/[locale]/app/examples">) {
@@ -36,8 +36,6 @@ export default function ExamplesPage({ params }: PageProps<"/[locale]/app/exampl
   const t = useTranslations("Gallery");
   const scenario = useTranslations("Scenario");
   const explorer = useTranslations("Explorer");
-  const asLoaded = explorerQueries("as_loaded");
-  const fixed = explorerQueries("fixed");
   const { covered, total } = coverageTotals(COVERAGE);
 
   const optionName = (dimension: string, option: string) => {
@@ -47,7 +45,7 @@ export default function ExamplesPage({ params }: PageProps<"/[locale]/app/exampl
 
   return (
     <>
-      <SiteNav variant="minimal" />
+      <SiteNav />
       <main className="wide flex-1 pt-10 pb-24 md:pt-14">
         <header className="max-w-[43rem]">
           <p className="type-label">{t("label")}</p>
@@ -73,12 +71,11 @@ export default function ExamplesPage({ params }: PageProps<"/[locale]/app/exampl
                   {VARIANTS.map((variant) => {
                     const status = summary.runs[variant].verdict.status;
                     const name = t(variant === "as_loaded" ? "asLoaded" : "fixed");
-                    const query = (variant === "as_loaded" ? asLoaded : fixed)[id] ?? "";
                     return (
                       <figure key={variant} className="min-w-0">
                         <ExampleClip
                           clip={`/demo/clips/${id}.${variant}`}
-                          href={query}
+                          href={`/app/lab/${id}?variant=${variant}`}
                           label={t("clip.alt", { title, variant: name })}
                           linkLabel={t("clip.openName", { title, variant: name })}
                         />
@@ -104,7 +101,7 @@ export default function ExamplesPage({ params }: PageProps<"/[locale]/app/exampl
                   })}
                 </div>
                 <div className="mt-3">
-                  <ExampleLinks id={id} explorer={asLoaded[id] ?? ""} fixedExplorer={fixed[id]} />
+                  <ExampleLinks id={id} />
                 </div>
               </li>
             );

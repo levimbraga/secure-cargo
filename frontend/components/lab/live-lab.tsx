@@ -6,7 +6,6 @@ import { useFormatter, useTranslations } from "next-intl";
 import { RotateCcw, StepBack, StepForward } from "lucide-react";
 
 import { useShownUnits } from "@/components/units-context";
-import { LabControlsPanel } from "@/components/lab/lab-controls";
 import { LabProgress, LabResult } from "@/components/lab/lab-result";
 import { type PushDirection, useLabClock } from "@/components/lab/use-lab-clock";
 import { Charts } from "@/components/scenario/charts";
@@ -494,18 +493,6 @@ const LabBody = memo(function LabBody({
               )}
             </div>
           )}
-        </div>
-
-        <div className="lg:col-start-2 lg:row-span-2 lg:row-start-2">
-          {lab.controls && lab.limits ? (
-            <LabControlsPanel
-              controls={lab.controls}
-              limits={lab.limits}
-              authored={lab.authored}
-              onChange={lab.changeControls}
-              onReset={lab.resetControls}
-            />
-          ) : null}
         </div>
 
         <div className="min-w-0 lg:col-start-1 lg:row-start-3">
